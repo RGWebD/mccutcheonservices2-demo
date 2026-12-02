@@ -114,4 +114,4 @@ def contact():
 def e404():
     body = f'''<section class="e404"><div><b>404</b><h1 style="font-size:clamp(32px,5vw,56px)">Nothing dug up here.</h1><p class="lead">That page doesn&rsquo;t exist. Try one of these instead.</p>
 <div class="ctas" style="justify-content:center;margin-top:20px"><a class="btn" href="{R}">Home</a><a class="btn ghost" href="{R}services/">Services</a><a class="btn ghost" href="{R}service-areas/">Service areas</a><a class="btn ghost" href="{TEL}">Call {B["phone_plain"]}</a></div></div></section>'''
-    return page("404.html", "Page not found | McCutcheon Services, LLC.", "This page doesn't exist. Find McCutcheon Services' excavation and utility trenching pages here.", body)
+    return page("404.html", "Page not found | McCutcheon Services, LLC.", "This page doesn't exist. Find McCutcheon Services' excavation and utility trenching pages here.", body, cur='404')
