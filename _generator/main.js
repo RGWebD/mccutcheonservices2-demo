@@ -45,7 +45,7 @@ const lb=$('.tlb');if(lb){const im=$('img',lb),cp=$('p',lb);let list=[],k=0,last
   if(e.key==='Tab'){const f=$$('button',lb);const a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
  let sx=null;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(sx==null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(k+(d<0?1:-1));sx=null})}
 // quote forms -> prefilled email (nothing is submitted anywhere)
-$$('form[data-quote]').forEach(f=>{const to=f.dataset.to;const out=$('.pvout',f);
+$$('form[data-quote]').forEach(f=>{const to=f.dataset.mailto;const out=$('.pvout',f);
  const q=new URLSearchParams(location.search);if(q.get('service')&&f.service){[...f.service.options].forEach(o=>{if(o.value===q.get('service'))f.service.value=o.value})}
  if(q.get('area')&&f.loc)f.loc.value=q.get('area');
  f._build=()=>{const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();const type=(f.querySelector('input[name=type]:checked')||{}).value||'';

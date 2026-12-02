@@ -21,12 +21,13 @@ def locator(h2="What do the 811 paint colors in my yard mean?"):
 
 GAL = ["hero-palms","operator-field","trench-pipe","driveway-sunset","dirt-grade","trailer","yard-machine","trench-sunset","trench-fence","yard-wide"]
 LAY = {"operator-field":"w2","trench-pipe":"h2","driveway-sunset":"w2","trench-sunset":"h2","yard-wide":"w2"}
-def gallery(keys=GAL):
+def gallery(keys=GAL, lay=None):
+    L = lay or LAY
     out = []
     for k in keys:
         alt, cap = PHOTOS[k]
-        out.append(f'<button class="{LAY.get(k,"")}" data-full="{R}images/{k}.webp" data-cap="{E(cap)}" aria-label="Open photo: {E(cap)}"><figure style="margin:0;height:100%">{img(k,"(max-width:760px) 50vw, 25vw")}<figcaption>{E(cap)}</figcaption></figure></button>')
-    return '<div class="gal">' + ''.join(out) + '</div>'
+        out.append(f'<button class="{L.get(k,"")}" data-full="{R}images/{k}.webp" data-cap="{E(cap)}" aria-label="Open photo: {E(cap)}"><figure style="margin:0;height:100%">{img(k,"(max-width:760px) 50vw, 25vw")}<figcaption>{E(cap)}</figcaption></figure></button>')
+    return '<div class="gal mas">' + ''.join(out) + '</div>'
 
 def review_cards(rs=REVIEWS, cls=''):
     return f'<div class="revs {cls}">' + ''.join(
@@ -48,15 +49,15 @@ def area_map():
     for k, (la, lo) in PTS.items():
         x, y = proj(la, lo); a = AR[k]
         hq = ' hq' if k == 'ocala' else ''
-        dx = -14 if k in ('silver-springs',) else 14
+        dx = -20 if k in ('silver-springs',) else 20
         anchor = 'end' if k in ('silver-springs',) else 'start'
-        dy = -14 if k == 'silver-springs' else 5
-        pins.append(f'<g class="pin{hq}"><a href="{area_url(k)}"><circle class="pulse" cx="{x}" cy="{y}" r="12"></circle><circle class="p" cx="{x}" cy="{y}" r="8"></circle>'
+        dy = -18 if k == 'silver-springs' else 10
+        pins.append(f'<g class="pin{hq}"><a href="{area_url(k)}"><circle class="pulse" cx="{x}" cy="{y}" r="18"></circle><circle class="p" cx="{x}" cy="{y}" r="12"></circle>'
                     f'<text x="{x+dx}" y="{y+dy}" text-anchor="{anchor}">{E(a["name"])}</text></a></g>')
     fx, fy = proj(29.20, -81.80)
     return (f'<div class="mapw" data-r><svg viewBox="0 0 1000 640" role="img" aria-label="Stylized map of Marion County, Florida showing Ocala, Silver Springs, Belleview, Dunnellon, McIntosh and Reddick">'
       f'<defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="10" stroke="#3f4a3a" stroke-width="3"/></pattern></defs>'
       f'<polygon points="{pts}" fill="#353535" stroke="#F08234" stroke-width="3" stroke-dasharray="10 6"/>'
-      f'<ellipse cx="{fx}" cy="{fy}" rx="110" ry="150" fill="url(#hatch)" opacity=".8"/><text x="{fx}" y="{fy+4}" text-anchor="middle" fill="#9fae95" style="font:400 14px var(--f);letter-spacing:.14em">OCALA NATIONAL FOREST</text>'
-      f'<text x="80" y="620" fill="#aaa" style="font:400 13px var(--f);letter-spacing:.2em">MARION COUNTY · FLORIDA</text>'
+      f'<ellipse cx="{fx}" cy="{fy}" rx="150" ry="150" fill="url(#hatch)" opacity=".8"/><text x="{fx}" y="{fy+4}" text-anchor="middle" fill="#9fae95" style="font:400 22px var(--f);letter-spacing:.12em">OCALA NATIONAL FOREST</text>'
+      f'<text x="70" y="40" fill="#aaa" style="font:400 20px var(--f);letter-spacing:.2em">MARION COUNTY · FLORIDA</text>'
       + ''.join(pins) + '</svg><span class="note">Stylized, approximate positions, not to scale</span></div>')

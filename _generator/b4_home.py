@@ -26,8 +26,9 @@ def home():
 <div class="ctas"><a class="btn" href="{R}contact/#estimate">Get a free estimate {ic("arrow")}</a><a class="btn ghost" href="{TEL}">{ic("phone")} {B["phone_plain"]}</a></div>
 <div class="trust"><span>{ic("check")}Free estimates</span><span>{ic("check")}Residential &amp; commercial</span><span>{ic("clock")}{B["hours"]}</span><span>{ic("pin")}Marion &amp; surrounding counties</span></div>
 </div>
-<div class="qcard" id="quote"><h2>Get a Quote</h2><p class="sub">Serving Marion and surrounding counties</p>{quote_form("hq", compact=True)}</div>
-</div></section>
+</div>
+<div class="qbar" id="quote"><div class="qhd"><h2>Get a Quote</h2><p class="sub">Serving Marion and surrounding counties</p><p class="fnote">Opens your email app, filled in. Nothing is sent until you press send.</p></div>{quote_form("hq", compact=True)}</div>
+</section>
 <div class="mq" aria-hidden="true"><div class="mq-t">{mq}{mq}</div></div>
 
 <section class="sec dark on-dark"><span class="bgword" aria-hidden="true">DIG IN</span><div class="wrap split">
@@ -64,7 +65,7 @@ def home():
 <section class="sec cr"><div class="wrap">{locator()}</div></section>
 
 <section class="sec or"><div class="wrap"><div class="sh" data-r><span class="kick">Projects</span><h2>Our Work</h2><p>Completed excavation, trenching, grading, drainage, and site work for builders, contractors, and property owners.</p></div>
-{gallery(["operator-field","yard-wide","trench-sunset","driveway-sunset","dirt-grade","yard-machine"])}
+{gallery(["operator-field","yard-wide","trench-sunset","driveway-sunset","dirt-grade","yard-machine"], {"operator-field":"w2","yard-wide":"w2","trench-sunset":"h2","driveway-sunset":"w2","dirt-grade":"h2","yard-machine":"w2"})}
 <div class="ctas" style="margin-top:30px"><a class="btn dk" href="{R}projects/">See all project photos {ic("arrow")}</a></div></div></section>
 
 <section class="sec or2"><div class="wrap"><div class="sh" data-r style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;max-width:none;flex-wrap:wrap"><div style="max-width:640px"><span class="kick">Client Reviews</span><h2>Read what our clients have to say</h2></div>{gbp_link()}</div>

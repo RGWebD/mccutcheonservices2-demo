@@ -78,7 +78,12 @@ def quote_form(fid="q", compact=False):
     msg = f'<div class="fl full"><label for="{fid}-ms">Tell us about your project</label><textarea id="{fid}-ms" name="msg" placeholder="What needs digging, grading or draining, and roughly how big is it?"></textarea></div>'
     note = f'<p class="fnote">Opens your email app with these details filled in, addressed to {B["email"]}. Nothing is sent until you press send. Prefer to talk? Call <a href="{TEL}" style="color:inherit">{B["phone_plain"]}</a>.</p>'
     copy = '' if compact else '<button type="button" class="btn ln" data-copy style="margin-top:10px">Copy details</button>'
-    return (f'<form data-quote data-to="{B["email"]}" novalidate><div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>'
+    if compact:
+        fn1 = f'<div class="fl"><label for="{fid}-fn">First name *</label><input id="{fid}-fn" name="fn" autocomplete="given-name" required></div>'
+        ph1 = f'<div class="fl"><label for="{fid}-ph">Phone *</label><input id="{fid}-ph" name="ph" type="tel" autocomplete="tel" required></div>'
+        return (f'<form data-quote data-mailto="{B["email"]}" novalidate class="qrow">{seg}{fn1}{ph1}{svc}{loc}'
+                f'<div class="fl"><span class="lb" aria-hidden="true">&nbsp;</span><button class="btn" type="submit">{ic("mail")} Email request</button></div><div class="pvout" aria-live="polite"></div></form>')
+    return (f'<form data-quote data-mailto="{B["email"]}" novalidate><div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>'
             f'<button class="btn" type="submit">{ic("mail")} Email my estimate request</button>{copy}{note}<div class="pvout" aria-live="polite"></div></form>')
 
 def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.jpg', robots='noindex, nofollow'):

@@ -32,9 +32,9 @@ def about():
 
 def projects():
     cr = [("Home",""),("Projects","projects/")]
-    body = f'''<section class="phero"><div class="phero-bg">{img("trench-pipe","100vw",lazy=False)}</div><div class="wrap">{crumbs_html(cr)}<span class="kick o">Projects</span><h1>Our Work</h1>
+    body = f'''<section class="phero"><div class="phero-bg">{img("hero-palms","100vw",lazy=False)}</div><div class="wrap">{crumbs_html(cr)}<span class="kick o">Projects</span><h1>Our Work</h1>
 <p class="lead">Completed excavation, trenching, grading, drainage, and site work for builders, contractors, and property owners.</p></div></section>
-<section class="sec or"><div class="wrap">{gallery([k for k in GAL if k!="trench-pipe"])}<p style="margin-top:20px;font-size:15px">Tap any photo to open it full size. Use the arrow keys or swipe to move between photos.</p></div></section>
+<section class="sec or"><div class="wrap">{gallery(["operator-field","trench-sunset","trench-pipe","yard-machine","driveway-sunset","trench-fence","dirt-grade","trailer","yard-wide"], {"operator-field":"w2","trench-sunset":"h2","trench-pipe":"h2","driveway-sunset":"w2","trench-fence":"h2","yard-wide":"w2","trailer":"w2"})}<p style="margin-top:20px;font-size:15px">Tap any photo to open it full size. Use the arrow keys or swipe to move between photos.</p></div></section>
 <section class="sec dark on-dark"><div class="wrap"><div class="sh" data-r><span class="kick o">See it by service</span><h2>Services in these photos</h2></div>
 <div class="cards">{"".join(svc_card(SV[x], i) for i, x in enumerate(["utility-trenching","land-clearing","grading","driveway-grading","building-pads","site-preparation"]))}</div></div></section>
 {cta_band()}'''

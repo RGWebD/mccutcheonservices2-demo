@@ -39,6 +39,7 @@ REVIEWS = [
          text="McCutcheon Services dug a 200 foot trench for underground utilities on my property. Mark showed up when scheduled and worked efficiently, completing the job before the rain hit. I will use McCutcheon Services again and highly recommend them for a skilled job well done at a fair price."),
 ]
 
+PORTRAIT = {"trench-pipe","trench-sunset","trench-fence"}
 PHOTOS = {  # key: (alt, caption)
  "hero-palms": ("Orange Kubota compact excavator on a cleared residential lot among palm trees in Marion County", "Lot cleared and ready"),
  "operator-field": ("An operator running a Kubota KX030-4 compact excavator on an open Central Florida tract", "Digging on open acreage"),

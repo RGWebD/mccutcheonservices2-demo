@@ -41,7 +41,7 @@ dict(slug="driveway-grading", group="grading", name="Driveway Grading", icon="ro
        ("Do you pave driveways?", "We grade the driveway base. Paving or surfacing is done by a paving contractor.")],
  related=["grading","land-clearing","drainage","culverts-swales"]),
 
-dict(slug="drainage", group="drainage", name="Drainage Solutions", icon="drain", img="trench-sunset", img2="trench-fence",
+dict(slug="drainage", group="drainage", name="Drainage Solutions", icon="drain", img="dirt-grade", img2="trench-sunset",
  title="Yard & Property Drainage Solutions | Ocala, FL",
  meta="Drainage solutions in Ocala and Marion County: French drains, culverts, swales and storm lines that keep water moving away from your property and structures. Free estimates.",
  theirs="French drains, culverts, swales and storm lines that keep water moving away from your property and structures.",
@@ -62,7 +62,7 @@ dict(slug="drainage", group="drainage", name="Drainage Solutions", icon="drain",
        ("Can drainage go to the street or a ditch?", "Where it's allowed. Where you can discharge water depends on the county, the city and your neighbors' property, so the outlet is planned before digging.")],
  related=["french-drains","culverts-swales","grading","utility-trenching"]),
 
-dict(slug="french-drains", group="drainage", name="French Drains", icon="french", img="trench-fence", img2="trench-sunset",
+dict(slug="french-drains", group="drainage", name="French Drains", icon="french", img="yard-machine", img2="trench-fence",
  title="French Drain Installation in Ocala & Marion County, FL",
  meta="French drain installation in Ocala and Marion County: gravel-filled trenches with perforated pipe that collect water and carry it away from your house and yard. Call (352) 843-3665.",
  theirs="French drains, culverts, swales and storm lines that keep water moving away from your property and structures.",

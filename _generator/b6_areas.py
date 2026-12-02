@@ -36,11 +36,15 @@ def area_page(a):
         counties = ('<section class="sec cr"><div class="wrap"><div class="sh" data-r><span class="kick o">Bordering Marion County</span><h2>Which counties surround Marion County?</h2>'
                     '<p>Marion County is bordered by seven counties. Call with your location to check availability.</p></div><div class="countyl">'
                     + ''.join(f'<div data-r><b>{E(c)}</b>{E(t)}</div>' for c, t in a['counties']) + '</div></div></section>')
+    mapq = {"marion-county":"Marion+County,+FL","surrounding-counties":"Marion+County,+FL"}.get(a['slug'], nm_.replace(' ','+')+',+FL')
+    mapz = {"marion-county":9,"surrounding-counties":8}.get(a['slug'], 12)
     h1 = f"Excavation &amp; Utility Trenching in {E(nm_)}, FL" if a['kind'] != 'Region' else "Excavation in the Counties Surrounding Marion"
     body = f'''<section class="phero"><div class="phero-bg">{img(a["img"],"100vw",lazy=False)}</div><div class="wrap">
 {crumbs_html(cr)}<span class="kick o">{E(a["kind"])} · {E(a["county"])}</span><h1>{h1}</h1><p class="lead">{E(a["lead"])}</p>
 <div class="ctas"><a class="btn" href="{R}contact/?area={E(nm_).replace(" ","%20")}#estimate">Free estimate {where} {ic("arrow")}</a><a class="btn ghost" href="{TEL}">{ic("phone")} {B["phone_plain"]}</a></div></div></section>
-<section class="sec"><div class="wrap ans"><div><div class="qa" data-r><span class="tag">Quick answer</span><h2>Does McCutcheon Services work {where}?</h2><p>{E(a["answer"])}</p></div></div>
+<section class="sec"><div class="wrap ans"><div><div class="qa" data-r><span class="tag">Quick answer</span><h2>Does McCutcheon Services work {where}?</h2><p>{E(a["answer"])}</p></div>
+<div class="mapf" data-r style="margin-top:30px;height:320px"><iframe src="https://maps.google.com/maps?q={mapq}&amp;z={mapz}&amp;output=embed" title="Map of {E(nm_)}, Florida" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<p style="font-size:14px;color:var(--mut);margin-top:10px">Map of {E(nm_ if a["kind"]!="Region" else "Marion County and the surrounding area")}. We come to your job site.</p></div>
 <aside class="side" data-r style="--d:1"><h3>{E(B["name"])}</h3><ul><li>{ic("phone")}<a href="{TEL}" style="color:#fff">{B["phone_plain"]}</a></li><li>{ic("mail")}<a href="{MAIL}" style="color:#fff;word-break:break-all">{B["email"]}</a></li><li>{ic("pin")}Based in Ocala, FL</li><li>{ic("clock")}{B["hours"]}</li></ul>
 <a class="btn" href="{R}contact/?area={E(nm_).replace(" ","%20")}#estimate">Free estimate</a></aside></div></section>
 <section class="sec dark on-dark"><div class="wrap"><div class="sh" data-r><span class="kick o">Local know-how</span><h2>What should you know about digging {where}?</h2></div><div class="cards">{local}</div></div></section>

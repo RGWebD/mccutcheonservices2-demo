@@ -50,8 +50,8 @@ def service_page(s):
 
 <section class="sec"><div class="wrap ans">
 <div><div class="qa" data-r><span class="tag">Quick answer</span><h2>What is {E(nm(s))}?</h2><p>{E(s["answer"])}</p></div>
-<div data-r style="margin-top:46px"><h2>What&rsquo;s included in {E(nm(s))}?</h2><ul class="checks" style="margin-top:20px">{inc}</ul></div>
-<div class="frame" data-r style="margin-top:40px">{img(body_img)}<span class="cap">{E(PHOTOS[body_img][1])}</span></div></div>
+<div class="incl"><div data-r><h2>What&rsquo;s included in {E(nm(s))}?</h2><ul class="checks" style="margin-top:20px">{inc}</ul></div>
+<div class="frame{" tall" if body_img in PORTRAIT else ""}" data-r style="--d:1">{img(body_img,"(max-width:760px) 100vw, 30vw")}<span class="cap">{E(PHOTOS[body_img][1])}</span></div></div></div>
 <aside class="side" data-r style="--d:1"><h3>{E(g[1])}</h3><p style="font-size:15px;color:#cfc9c4">{E(g[2])}</p><ul>{sib_html}</ul>
 <a class="btn" href="{TEL}">{ic("phone")} Call {B["phone_plain"]}</a><a class="btn ghost" href="{R}contact/#estimate">Free estimate</a>
 <p style="font-size:13px;color:#aaa;margin:14px 0 0">{E(B["area_line"])} · {B["hours"]}</p></aside></div></section>

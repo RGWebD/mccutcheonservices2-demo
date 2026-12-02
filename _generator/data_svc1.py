@@ -8,7 +8,7 @@ GROUPS = [
 ]
 
 SERVICES = [
-dict(slug="utility-trenching", group="underground", name="Utility Trenching", icon="trench", img="trench-pipe", img2="trench-fence",
+dict(slug="utility-trenching", group="underground", name="Utility Trenching", icon="trench", img="operator-field", img2="trench-pipe",
  title="Utility Trenching in Ocala & Marion County, FL",
  meta="Utility trenching in Ocala and Marion County for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec. Free estimates: (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
@@ -32,7 +32,7 @@ dict(slug="utility-trenching", group="underground", name="Utility Trenching", ic
        ("Do you work for contractors as well as homeowners?", "Yes. We dig utility trenches for property owners, builders and contractors, on both residential and commercial projects.")],
  related=["water-line-trenching","sewer-line-trenching","electrical-communication-trenching","drainage"]),
 
-dict(slug="water-line-trenching", group="underground", name="Water Line Trenching", icon="drop", img="trench-sunset", img2="yard-wide",
+dict(slug="water-line-trenching", group="underground", name="Water Line Trenching", icon="drop", img="yard-wide", img2="trench-sunset",
  title="Water Line Trenching in Ocala, FL | McCutcheon Services",
  meta="Water line trenching in Ocala and Marion County: new water service runs, lines to barns and outbuildings, and irrigation mains, dug to depth and backfilled. Call (352) 843-3665.",
  theirs="We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching.",
@@ -53,7 +53,7 @@ dict(slug="water-line-trenching", group="underground", name="Water Line Trenchin
        ("Will my well or irrigation lines be marked by 811?", "Usually not. Sunshine 811 notifies the owners of public utility lines. Private lines on your property, like a well line, sprinkler system or a line to an outbuilding, need to be pointed out before digging.")],
  related=["utility-trenching","sewer-line-trenching","grading","land-clearing"]),
 
-dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line Trenching", icon="pipe", img="trench-fence", img2="trench-pipe",
+dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line Trenching", icon="pipe", img="yard-machine", img2="trench-fence",
  title="Sewer & Septic Line Trenching in Marion County, FL",
  meta="Sewer and septic line trenching in Ocala and Marion County, FL. Trenches dug to depth and grade for sewer laterals and septic lines, then backfilled. Free estimates.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
@@ -74,7 +74,7 @@ dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line
        ("Can you dig next to my foundation or fence?", "Yes. Tight work along fences and next to houses is where a compact excavator earns its keep.")],
  related=["utility-trenching","water-line-trenching","drainage","excavation"]),
 
-dict(slug="electrical-communication-trenching", group="underground", name="Electrical & Communication Line Trenching", icon="bolt", img="operator-field", img2="trench-sunset",
+dict(slug="electrical-communication-trenching", group="underground", name="Electrical & Communication Line Trenching", icon="bolt", img="trailer", img2="trench-sunset",
  title="Electrical Conduit & Communication Line Trenching | Ocala, FL",
  meta="Trenching for underground electrical conduit, power to shops, barns, wells and gates, and phone, cable and fiber lines in Ocala and Marion County. Call (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",

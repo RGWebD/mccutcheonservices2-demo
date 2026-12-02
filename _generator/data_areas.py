@@ -37,7 +37,7 @@ dict(slug="belleview", name="Belleview", kind="City", county="Marion County", im
  nearby=["ocala","marion-county","dunnellon","surrounding-counties"],
  popular=["french-drains","grading","sewer-line-trenching","water-line-trenching","building-pads","site-preparation"]),
 
-dict(slug="dunnellon", name="Dunnellon", kind="City", county="Marion County", img="trench-sunset",
+dict(slug="dunnellon", name="Dunnellon", kind="City", county="Marion County", img="driveway-sunset",
  title="Excavation & Utility Trenching in Dunnellon, FL | McCutcheon Services",
  meta="Dunnellon, FL utility trenching, excavation, grading and drainage from McCutcheon Services, LLC., serving southwest Marion County. Free estimates: (352) 843-3665.",
  lead="In southwest Marion County, Dunnellon's river lots and wooded homesites call for careful digging and drainage that works.",
