@@ -307,3 +307,17 @@ a.card:hover{transform:translateY(-6px);box-shadow:var(--sh);background:#262626}
 .gal.mas button{display:block;width:100%;margin:0 0 14px;break-inside:avoid}
 .gal.mas img{height:auto}
 @media (max-width:760px){.gal.mas{columns:2 140px;column-gap:10px}.gal.mas button{margin-bottom:10px}}
+
+/* intro (ported from RGWebD/mccutcheonservices "boot" screen; namespaced mcboot) */
+.mcboot{position:fixed;inset:0;z-index:400;background:var(--ink2);display:flex;align-items:center;justify-content:center;transition:opacity .4s;cursor:pointer}
+.mcboot.out{opacity:0}
+.mcboot-in{text-align:center;position:relative;width:min(440px,86vw)}
+.mcboot-mark{width:100%;height:auto;position:absolute;left:0;top:-20px;overflow:visible}
+.mcboot-mark path{fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:mcbdraw .9s forwards}
+.mcboot-mark .mbm2{stroke:var(--or);animation-delay:.5s}.mcboot-mark .mbm3{stroke:var(--or);animation-delay:.8s}
+.mcboot-logo{position:relative;width:240px;height:auto;margin:40px auto 0;opacity:0;transform:translateY(14px) scale(.96);animation:mcbl .6s .9s forwards}
+@keyframes mcbdraw{to{stroke-dashoffset:0}}@keyframes mcbl{to{opacity:1;transform:none}}
+.mcboot-t{font:600 .8rem ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;letter-spacing:.2em;color:var(--or);margin:60px 0 .4em}
+.mcboot-s{font:500 .7rem ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;color:rgba(255,255,255,.5);margin:0}
+.mcboot-on .hero h1 .ln>span,.mcboot-on .hero-bg img{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.mcboot{display:none!important}}

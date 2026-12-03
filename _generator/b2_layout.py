@@ -102,4 +102,11 @@ def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.j
       f'<link rel="preload" as="image" href="{R}images/logo-header.webp"><link rel="stylesheet" href="{R}css/styles.css">'
       f'<link rel="alternate" type="text/plain" title="LLM summary" href="{R}llms.txt">'
       f'{lds}</head><body>')
-    return head + header(cur) + f'<main id="main">{body}</main>' + footer() + '</body></html>'
+    intro = ''
+    if path == '':
+        intro = (f'<div class="mcboot" hidden aria-hidden="true"><div class="mcboot-in"><svg class="mcboot-mark" viewBox="0 0 400 200">'
+                 f'<path class="mbm1" pathLength="1" d="M40 160 L80 40 L320 40 L360 160 Z"/><path class="mbm2" pathLength="1" d="M60 175 L340 175"/>'
+                 f'<path class="mbm3" pathLength="1" d="M180 100 l40 0 M200 80 l0 40"/></svg>'
+                 f'<img class="mcboot-logo" src="{R}images/logo-header.webp" width="520" height="321" alt="">'
+                 f'<p class="mcboot-t">MARKING THE DIG SITE\u2026</p><p class="mcboot-s">Click or press any key to skip</p></div></div>')
+    return head + intro + header(cur) + f'<main id="main">{body}</main>' + footer() + '</body></html>'

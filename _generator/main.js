@@ -1,5 +1,12 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* intro: home only, once per session, skip on click/any key, auto-ends at 2.3s (ported from v1 "boot") */
+const boot=$('.mcboot');
+if(boot){let seen=false;try{seen=sessionStorage.getItem('mcc2-boot')}catch(e){}
+ if(RM||seen){boot.remove()}else{try{sessionStorage.setItem('mcc2-boot','1')}catch(e){}
+  boot.hidden=false;document.documentElement.classList.add('mcboot-on');
+  let done=false;const end=()=>{if(done)return;done=true;boot.classList.add('out');document.documentElement.classList.remove('mcboot-on');setTimeout(()=>boot.remove(),420);removeEventListener('keydown',end)};
+  boot.addEventListener('click',end);addEventListener('keydown',end);setTimeout(end,2300)}}
 const hd=$('.hd'),prog=$('.prog'),mbar=$('.mbar');
 function onS(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd&&hd.classList.toggle('scd',y>20);prog&&prog.style.setProperty('--sp',h>0?y/h:0);
  mbar&&mbar.classList.toggle('show',y>420);
