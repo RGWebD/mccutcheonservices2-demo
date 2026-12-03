@@ -41,7 +41,7 @@ def footer():
       f'<div><a class="lk" href="{R}"><img src="{R}images/logo-lockup.webp" alt="McCutcheon Services, LLC. logo with phone 352-843-3665" loading="lazy" width="300" height="200"></a>'
       f'<p style="margin-top:18px"><b>{E(B["name"])}</b><br>{E(B["tagline"])}<br>{E(B["city"])}, {B["region"]} · {E(B["area_line"])}</p>'
       f'<p class="big"><a href="{TEL}">{B["phone_plain"]}</a></p>'
-      f'<p><a href="{MAIL}">{B["email"]}</a><br>Hours: {B["hours"]}</p>'
+      f'<p><a href="{MAIL}">{B["email"]}</a><br>Hours: {B["hours"]} <span class="obadge" data-open hidden></span></p>'
       f'<p><a href="{B["gbp"]}" rel="noopener" target="_blank">{ic("google","")} Find us on Google</a> · <a href="{B["facebook"]}" rel="noopener" target="_blank">Facebook</a></p></div>'
       f'<div><h4>Underground &amp; Excavation</h4><ul>{g(("underground","excavation"))}</ul></div>'
       f'<div><h4>Grading, Drainage &amp; Site Work</h4><ul>{g(("grading","drainage","sitework"))}</ul></div>'
@@ -52,7 +52,7 @@ def footer():
       f'</div></footer>'
       f'<div class="mbar"><a class="btn" href="{TEL}">{ic("phone")} Call</a><a class="btn dk" href="{R}contact/#estimate">Free estimate</a></div>'
       f'<aside class="pv" aria-label="Design preview notice"><span>Design preview · <a href="https://rgwebd.github.io/">RGWebD</a></span><button aria-label="Hide preview notice">×</button></aside>'
-      f'<div class="tlb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="pr" aria-label="Previous photo">‹</button><figure style="margin:0"><img alt=""><p></p></figure><button class="nx" aria-label="Next photo">›</button></div>'
+      f'<div class="tlb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="pr" aria-label="Previous photo">‹</button><figure style="margin:0"><img alt=""></figure><button class="nx" aria-label="Next photo">›</button></div>'
       f'<script src="{R}js/main.js" defer></script>')
 
 def cta_band(h="Ready to break ground?", p="Tell us about your project and McCutcheon Services will provide a free estimate.", svc=None, area=None):
@@ -72,19 +72,21 @@ def quote_form(fid="q", compact=False):
     names = (f'<div class="fl"><label for="{fid}-fn">First name *</label><input id="{fid}-fn" name="fn" autocomplete="given-name" required></div>'
              f'<div class="fl"><label for="{fid}-ln">Last name</label><input id="{fid}-ln" name="ln" autocomplete="family-name"></div>')
     contact = (f'<div class="fl"><label for="{fid}-ph">Phone *</label><input id="{fid}-ph" name="ph" type="tel" autocomplete="tel" required></div>'
-               f'<div class="fl"><label for="{fid}-em">Email</label><input id="{fid}-em" name="em" type="email" autocomplete="email"></div>')
+               f'<div class="fl"><label for="{fid}-em">Email (optional, for replies)</label><input id="{fid}-em" name="em" type="email" autocomplete="email"></div>')
     svc = f'<div class="fl"><label for="{fid}-sv">Service needed</label><select id="{fid}-sv" name="service"><option value="">Choose a service</option>{opts}</select></div>'
-    loc = f'<div class="fl"><label for="{fid}-lo">Project location</label><input id="{fid}-lo" name="loc" placeholder="City or area" list="{fid}-al"><datalist id="{fid}-al">' + ''.join(f'<option value="{E(a["name"])}">' for a in AREAS if a['kind']!='Region') + '</datalist></div>'
+    loc = f'<div class="fl"><label for="{fid}-lo">Project location</label><input id="{fid}-lo" name="loc" placeholder="City or county" list="{fid}-al"><datalist id="{fid}-al">' + ''.join(f'<option value="{E(a["name"])}">' for a in AREAS) + '</datalist></div>'
     msg = f'<div class="fl full"><label for="{fid}-ms">Tell us about your project</label><textarea id="{fid}-ms" name="msg" placeholder="What needs digging, grading or draining, and roughly how big is it?"></textarea></div>'
-    note = f'<p class="fnote">Opens your email app with these details filled in, addressed to {B["email"]}. Nothing is sent until you press send. Prefer to talk? Call <a href="{TEL}" style="color:inherit">{B["phone_plain"]}</a>.</p>'
-    copy = '' if compact else '<button type="button" class="btn ln" data-copy style="margin-top:10px">Copy details</button>'
+    hp = '<div class="hpot" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>'
+    status = '<div class="fstat" role="status" aria-live="polite" hidden></div>'
+    act = f'https://formsubmit.co/{B["email"]}'
     if compact:
         fn1 = f'<div class="fl"><label for="{fid}-fn">First name *</label><input id="{fid}-fn" name="fn" autocomplete="given-name" required></div>'
         ph1 = f'<div class="fl"><label for="{fid}-ph">Phone *</label><input id="{fid}-ph" name="ph" type="tel" autocomplete="tel" required></div>'
-        return (f'<form data-quote data-mailto="{B["email"]}" novalidate class="qrow">{seg}{fn1}{ph1}{svc}{loc}'
-                f'<div class="fl"><span class="lb" aria-hidden="true">&nbsp;</span><button class="btn" type="submit">{ic("mail")} Email request</button></div><div class="pvout" aria-live="polite"></div></form>')
-    return (f'<form data-quote data-mailto="{B["email"]}" novalidate><div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>'
-            f'<button class="btn" type="submit">{ic("mail")} Email my estimate request</button>{copy}{note}<div class="pvout" aria-live="polite"></div></form>')
+        em1 = f'<div class="fl"><label for="{fid}-em">Email (optional)</label><input id="{fid}-em" name="em" type="email" autocomplete="email"></div>'
+        return (f'<form data-quote action="{act}" method="POST" novalidate class="qrow">{seg}{fn1}{ph1}{em1}{svc}{loc}{hp}'
+                f'<div class="fl"><span class="lb" aria-hidden="true">&nbsp;</span><button class="btn" type="submit">{ic("mail")} Send request</button></div>{status}</form>')
+    return (f'<form data-quote action="{act}" method="POST" novalidate><div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>{hp}'
+            f'<button class="btn" type="submit">{ic("mail")} Send my estimate request</button>{status}</form>')
 
 def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.jpg', robots='noindex, nofollow'):
     url = BASE + path

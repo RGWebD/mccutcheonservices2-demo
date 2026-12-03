@@ -1,10 +1,10 @@
 SERVICES2 = [
 dict(slug="excavation", group="excavation", name="Excavation", icon="bucket", img="yard-machine", img2="operator-field",
  title="Excavation Contractor in Ocala, FL | McCutcheon Services",
- meta="Residential and commercial excavation in Ocala and Marion County: foundations, basements, ponds and pads, dug safely and efficiently with the right equipment. Free estimates.",
+ meta="Residential and commercial excavation in Ocala and across 9 Florida counties: foundations, basements, ponds and pads, dug safely and efficiently with the right equipment. Free estimates.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Excavation is digging and moving earth to shape a site for what's going on it: a foundation, a basement, a pond, a building pad "
-         "or a utility run. McCutcheon Services is an excavation contractor serving Ocala, Marion County and the surrounding counties, "
+         "or a utility run. McCutcheon Services is an excavation contractor serving Ocala and 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia, "
          "for builders, contractors and property owners."),
  why=[("The right machine", "A Kubota compact excavator with a dozer blade digs, loads and back-drags on one machine."),
       ("Residential to commercial", "Small backyard jobs and contractor work, on the same schedule you were promised."),
@@ -21,12 +21,12 @@ dict(slug="excavation", group="excavation", name="Excavation", icon="bucket", im
  related=["foundation-basement-excavation","pond-excavation","building-pads","grading"]),
 
 dict(slug="foundation-basement-excavation", group="excavation", name="Foundation & Basement Excavation", icon="found", img="dirt-grade", img2="yard-wide",
- title="Foundation & Basement Excavation | Marion County, FL",
- meta="Foundation, footing and basement excavation in Ocala and Marion County, FL for builders, contractors and owner-builders. Dug to your plans. Call (352) 843-3665.",
+ title="Foundation & Basement Excavation | Ocala, FL & 9 Counties",
+ meta="Foundation, footing and basement excavation in Ocala and across 9 Florida counties, FL for builders, contractors and owner-builders. Dug to your plans. Call (352) 843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Foundation excavation is digging the footings, stem walls or below-grade space a structure's foundation is built in, to the "
          "lines and depths on the plans. Basement excavation goes deeper to open the space below grade. McCutcheon Services digs foundations "
-         "and basements in Ocala and across Marion County."),
+         "and basements in Ocala and across 9 Florida counties."),
  why=[("Dug to the plans", "Footings and foundation lines follow your plans and your builder's layout."),
       ("Builder-friendly", "We work with contractors and builders and keep to the schedule you were given."),
       ("Additions and outbuildings", "Garages, shops, additions, barns and slabs all start with good digging."),
@@ -36,17 +36,17 @@ dict(slug="foundation-basement-excavation", group="excavation", name="Foundation
           ("Locates", "Public lines are marked through Sunshine 811 before digging."),
           ("Excavate", "Footings and foundation areas are dug to the specified lines and depths."),
           ("Ready for the next trade", "The area is left ready for forms, inspection or the foundation crew.")],
- faqs=[("Do basements make sense in Marion County?", "Basements are less common in Central Florida than in colder states, mostly because of sandy soils, limestone and the water table. When a design calls for below-grade space, the excavation follows the engineer's plans."),
+ faqs=[("Do basements make sense in Central Florida?", "Basements are less common in Central Florida than in colder states, mostly because of sandy soils, limestone and the water table. When a design calls for below-grade space, the excavation follows the engineer's plans."),
        ("Do you work with builders and owner-builders?", "Yes. We work with builders, contractors and property owners."),
        ("Can you dig for an addition next to my house?", "Yes. A compact excavator works close to existing structures, fences and trees.")],
  related=["excavation","building-pads","site-preparation","grading"]),
 
 dict(slug="pond-excavation", group="excavation", name="Pond Digging & Excavation", icon="pond", img="yard-wide", img2="driveway-sunset",
- title="Pond Digging & Excavation in Ocala and Marion County, FL",
- meta="Pond digging, reshaping and expansion in Ocala and Marion County, FL, for farms, horse properties and homesites. Free estimates from McCutcheon Services: (352) 843-3665.",
+ title="Pond Digging & Excavation in Ocala and across 9 Florida counties, FL",
+ meta="Pond digging, reshaping and expansion in Ocala and across 9 Florida counties, FL, for farms, horse properties and homesites. Free estimates from McCutcheon Services: (352) 843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Pond excavation is digging a new pond, or cleaning out, reshaping or enlarging an existing one, and shaping its banks and the "
-         "spoil around it. McCutcheon Services digs and reshapes ponds on farms, horse properties and homesites in Marion County."),
+         "spoil around it. McCutcheon Services digs and reshapes ponds on farms, horse properties and homesites across 9 Florida counties."),
  why=[("Ponds that fit the land", "Shape, size and location are planned around how water already moves on your property."),
       ("Banks shaped", "Side slopes are cut and dressed, not left as a steep hole."),
       ("Spoil put to use", "Pond spoil can raise a low spot, build up a pad or be hauled away."),
@@ -56,18 +56,18 @@ dict(slug="pond-excavation", group="excavation", name="Pond Digging & Excavation
           ("Check what's required", "Ponds can need permits from the county or the water management district. Check before you dig, and ask us about it when you call."),
           ("Dig and shape", "The pond is dug and the banks are shaped."),
           ("Spoil and finish", "Spoil is spread, used for fill or hauled off, and the area is graded.")],
- faqs=[("Do I need a permit to dig a pond in Marion County?", "Sometimes. Depending on size and location, a pond can need approval from Marion County or the regional water management district. Check with them before work starts. We're happy to talk it through when you call."),
+ faqs=[("Do I need a permit to dig a pond?", "Sometimes. Depending on size and location, a pond can need approval from your county or the regional water management district. Check with them before work starts. We're happy to talk it through when you call."),
        ("Can you clean out an old pond?", "Yes. Ponds that have silted in or overgrown can be dug back out and reshaped."),
        ("What do you do with the dirt from a pond?", "It can be used on site to raise low areas or build pads, spread and graded, or hauled away.")],
  related=["excavation","drainage","grading","land-clearing"]),
 
 dict(slug="building-pads", group="excavation", name="Building Pads", icon="pad", img="driveway-sunset", img2="dirt-grade",
  title="Building Pad Prep & Grading | Ocala, FL | McCutcheon Services",
- meta="Building pads for homes, shops, barns, slabs and RV pads in Ocala and Marion County: cut, filled and graded to the right elevation. Free estimates: (352) 843-3665.",
+ meta="Building pads for homes, shops, barns, slabs and RV pads in Ocala and across 9 Florida counties: cut, filled and graded to the right elevation. Free estimates: (352) 843-3665.",
  theirs="Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.",
  answer=("A building pad is the leveled, raised area of soil a house, shop, barn or slab sits on. Building pad prep means clearing the spot, "
          "cutting or filling soil to the planned elevation, and grading it so water drains away. McCutcheon Services builds and grades pads "
-         "across Marion County."),
+         "across 9 Florida counties."),
  why=[("Right elevation", "Pads are set to the elevation on your plans so the slab sits above surrounding ground."),
       ("Drains away", "The pad and its edges are graded so water runs off, not toward the structure."),
       ("Any structure", "Homes, shops, barns, sheds, slabs, RV and equipment pads."),

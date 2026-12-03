@@ -6,8 +6,9 @@ def svc_card(s, d=0, light=False):
 
 HOME_FAQ = [
  ("What does McCutcheon Services do?", "McCutcheon Services, LLC. is an underground utility and excavation contractor in Ocala, Florida. We do utility trenching for water, sewer, electrical, gas and communication lines, plus excavation, grading, drainage and site work for property owners, builders and contractors."),
- ("What areas do you serve?", "We serve Ocala and all of Marion County, including Silver Springs, Belleview, Dunnellon, McIntosh and Reddick, and the surrounding counties."),
- ("Do you offer free estimates?", "Yes. Tell us about your project and McCutcheon Services will provide a free estimate. Call 352-843-3665 or email McCutcheonServicesLLC@gmail.com."),
+ ("What areas do you serve?", "We serve 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia. We\u2019re based in Ocala, and each county has its own page."),
+ ("What are your hours?", "Monday to Friday, 6:30 AM to 6:00 PM. We\u2019re closed Saturday and Sunday. Call 352-843-3665 or send the estimate form any time and we\u2019ll get back to you during business hours."),
+ ("Do you offer free estimates?", "Yes. Tell us about your project and McCutcheon Services will provide a free estimate. Call 352-843-3665 or email Mccutcheonservicesllc@gmail.com."),
  ("Do you take residential and commercial jobs?", "Yes. We work on residential and commercial projects, from a single backyard trench to site work for contractors."),
 ]
 
@@ -22,17 +23,17 @@ def home():
 <div class="wrap"><div>
 <div class="xp"><b data-to="10">10</b><span>Years industry<br>experience</span></div>
 <h1><span class="ln"><span>Quality work.</span></span><span class="ln"><span>Dependable service.</span></span></h1>
-<p class="lead">Underground utility &amp; excavation in Ocala, Florida. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners across Marion and surrounding counties.</p>
+<p class="lead">Underground utility &amp; excavation in Ocala, Florida. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners across 9 counties in Central and North Central Florida.</p>
 <div class="ctas"><a class="btn" href="{R}contact/#estimate">Get a free estimate {ic("arrow")}</a><a class="btn ghost" href="{TEL}">{ic("phone")} {B["phone_plain"]}</a></div>
-<div class="trust"><span>{ic("check")}Free estimates</span><span>{ic("check")}Residential &amp; commercial</span><span>{ic("clock")}{B["hours"]}</span><span>{ic("pin")}Marion &amp; surrounding counties</span></div>
+<div class="trust"><span>{ic("check")}Free estimates</span><span>{ic("check")}Residential &amp; commercial</span><span>{ic("clock")}Mon–Fri 6:30 AM–6 PM {OPEN}</span><span>{ic("pin")}Serving 9 Florida counties</span></div>
 </div>
 </div>
-<div class="qbar" id="quote"><div class="qhd"><h2>Get a Quote</h2><p class="sub">Serving Marion and surrounding counties</p><p class="fnote">Opens your email app, filled in. Nothing is sent until you press send.</p></div>{quote_form("hq", compact=True)}</div>
+<div class="qbar" id="quote"><div class="qhd"><h2>Get a Quote</h2><p class="sub">Serving all 9 counties, from Levy to Volusia</p></div>{quote_form("hq", compact=True)}</div>
 </section>
 <div class="mq" aria-hidden="true"><div class="mq-t">{mq}{mq}</div></div>
 
 <section class="sec dark on-dark"><span class="bgword" aria-hidden="true">DIG IN</span><div class="wrap split">
-<div class="stack" data-r><div class="frame tall">{img("trench-fence")}<span class="cap">{E(PHOTOS["trench-fence"][1])}</span></div><div class="f2 frame">{img("trailer","25vw")}</div></div>
+<div class="stack" data-r><div class="frame tall">{img("trench-fence")}</div><div class="f2 frame">{img("trailer","25vw")}</div></div>
 <div data-r style="--d:1"><span class="kick o">Our mission</span><h2>About McCutcheon Services</h2>
 <p class="lead">{E(B["mission"])}</p>
 <p style="color:#d9d3cf">{E(B["gbp_desc"])}</p>
@@ -44,16 +45,10 @@ def home():
 <div class="cards">{cards}</div>
 <div class="ctas" style="margin-top:34px" data-r><a class="btn" href="{R}services/">See all {len(SERVICES)} services {ic("arrow")}</a></div></div></section>
 
-<section class="sec or"><span class="bgword" aria-hidden="true">McCUTCHEON</span><div class="wrap">
-<div class="stats" data-r>
-<div class="stat"><b data-to="10">10</b><span>Years industry experience</span></div>
-<div class="stat"><b data-to="{len(SERVICES)}">{len(SERVICES)}</b><span>Services, each with its own page</span></div>
-<div class="stat"><b data-to="200" data-suf="ft">200ft</b><span>Utility trench on one client&rsquo;s property</span></div>
-<div class="stat"><b>Free</b><span>Estimates on every project</span></div></div></div></section>
 
 <section class="sec gy"><div class="wrap two" style="align-items:start">
 <div data-r><span class="kick o">How a job runs</span><h2>From the first call to clean backfill</h2><p class="lead">Every job follows the same simple path, so you always know what&rsquo;s next and when we&rsquo;ll be there.</p>
-<div class="frame" style="margin-top:30px">{img("trench-pipe")}<span class="cap">{E(PHOTOS["trench-pipe"][1])}</span></div></div>
+<div class="frame" style="margin-top:30px">{img("trench-pipe")}</div></div>
 <div class="proc">
 <div class="step"><h3>Tell us about the project</h3><p>Call {B["phone_plain"]} or send the estimate form. Residential or commercial, big or small.</p></div>
 <div class="step"><h3>Free estimate</h3><p>We go over the scope, the site and the schedule, and give you a free estimate.</p></div>
@@ -72,7 +67,7 @@ def home():
 {review_cards()}<div class="ctas" style="margin-top:30px"><a class="btn dk" href="{R}reviews/">All client reviews {ic("arrow")}</a></div></div></section>
 
 <section class="sec dark on-dark"><div class="wrap split">
-<div data-r><span class="kick o">Service areas</span><h2>Serving Marion and surrounding counties</h2><p class="lead" style="color:#e4ddd8">Based in Ocala. Every town below has its own page with local notes on soil, water and the kind of work it needs.</p>
+<div data-r><span class="kick o">Service areas</span><h2>Serving 9 counties across Central &amp; North Central Florida</h2><p class="lead" style="color:#e4ddd8">Based in Ocala, working in Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake and Volusia counties. Every county has its own page with local notes on ground, water and the work it needs.</p>
 <div class="chips" style="margin-top:22px">{"".join(f'<a href="{area_url(a["slug"])}">{ic("pin")}{E(a["name"])}</a>' for a in AREAS)}</div></div>
 <div data-r style="--d:1">{area_map()}</div></div></section>
 
@@ -81,5 +76,5 @@ def home():
 {cta_band()}'''
     lds = [biz_ld(), {"@context":"https://schema.org","@type":"WebSite","@id":BASE+"#site","name":B['name'],"url":BASE,"publisher":{"@id":BASE+"#business"}}, faq_ld(HOME_FAQ)]
     return page("", "McCutcheon Services, LLC. | Underground Utility & Excavation in Ocala, FL",
-                "Ocala, FL underground utility and excavation contractor: utility trenching, excavation, grading, drainage and site work across Marion and surrounding counties. Free estimates: 352-843-3665.",
+                "Ocala, FL underground utility and excavation contractor: utility trenching, excavation, grading, drainage and site work across 9 Central Florida counties. Free estimates: 352-843-3665.",
                 body, cur="", extra_ld=lds)

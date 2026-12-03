@@ -9,12 +9,12 @@ GROUPS = [
 
 SERVICES = [
 dict(slug="utility-trenching", group="underground", name="Utility Trenching", icon="trench", img="operator-field", img2="trench-pipe",
- title="Utility Trenching in Ocala & Marion County, FL",
- meta="Utility trenching in Ocala and Marion County for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec. Free estimates: (352) 843-3665.",
+ title="Utility Trenching in Ocala, FL & 9 Counties",
+ meta="Utility trenching in Ocala and across 9 Florida counties for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec. Free estimates: (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Utility trenching is digging a narrow, straight trench to the depth a buried line needs, so a water, sewer, electrical, gas or "
          "communication line can be laid in it, then backfilling the trench so the ground is solid again. McCutcheon Services digs "
-         "utility trenches across Ocala and Marion County for property owners, builders and contractors."),
+         "utility trenches across Ocala and 9 Florida counties for property owners, builders and contractors."),
  why=[("Dug to depth", "Every line has a depth it needs to sit at. The trench is cut to that depth along its whole run, not just at the ends."),
       ("Straight, clean walls", "A compact excavator cuts a narrow trench with clean walls, so there's less spoil to move and less lawn to repair."),
       ("Backfilled to spec", "Once the line is in, the soil goes back and is worked down so the trench line doesn't sink later."),
@@ -34,11 +34,10 @@ dict(slug="utility-trenching", group="underground", name="Utility Trenching", ic
 
 dict(slug="water-line-trenching", group="underground", name="Water Line Trenching", icon="drop", img="yard-wide", img2="trench-sunset",
  title="Water Line Trenching in Ocala, FL | McCutcheon Services",
- meta="Water line trenching in Ocala and Marion County: new water service runs, lines to barns and outbuildings, and irrigation mains, dug to depth and backfilled. Call (352) 843-3665.",
+ meta="Water line trenching in Ocala and across 9 Florida counties: new water service runs, lines to barns and outbuildings, and irrigation mains, dug to depth and backfilled. Call (352) 843-3665.",
  theirs="We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching.",
  answer=("Water line trenching is cutting the trench that a water pipe is laid in, from the meter, well or main to a house, barn, shop or "
-         "irrigation system, then backfilling it. McCutcheon Services digs water line trenches in Ocala and across Marion County and "
-         "the surrounding counties."),
+         "irrigation system, then backfilling it. McCutcheon Services digs water line trenches in Ocala and across 9 Florida counties."),
  why=[("Runs to anywhere", "House services, barns, stalls, shops, RV pads, garden spigots and irrigation mains."),
       ("Neat lawns", "A narrow trench means a narrow scar. The spoil goes back in and the surface is left smooth."),
       ("Around what's already there", "Trees, fences, driveways and other buried lines are planned around before digging."),
@@ -49,17 +48,17 @@ dict(slug="water-line-trenching", group="underground", name="Water Line Trenchin
           ("Dig the trench", "The trench is dug to the depth the pipe calls for, along the full run."),
           ("Pipe in, then backfill", "Once your plumber sets the pipe, the trench is backfilled and the surface smoothed.")],
  faqs=[("Who installs the water pipe?", "McCutcheon Services digs and backfills the trench. If a licensed plumber or your water utility is setting and connecting the pipe, we schedule the trench around their install and inspection."),
-       ("Can you trench to a barn or pasture spigot?", "Yes. Water runs to barns, stalls, shops and outbuildings are a common job on Marion County acreage."),
+       ("Can you trench to a barn or pasture spigot?", "Yes. Water runs to barns, stalls, shops and outbuildings are a common job on rural acreage."),
        ("Will my well or irrigation lines be marked by 811?", "Usually not. Sunshine 811 notifies the owners of public utility lines. Private lines on your property, like a well line, sprinkler system or a line to an outbuilding, need to be pointed out before digging.")],
  related=["utility-trenching","sewer-line-trenching","grading","land-clearing"]),
 
 dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line Trenching", icon="pipe", img="yard-machine", img2="trench-fence",
- title="Sewer & Septic Line Trenching in Marion County, FL",
- meta="Sewer and septic line trenching in Ocala and Marion County, FL. Trenches dug to depth and grade for sewer laterals and septic lines, then backfilled. Free estimates.",
+ title="Sewer & Septic Line Trenching in Ocala, FL & 9 Counties",
+ meta="Sewer and septic line trenching in Ocala and across 9 Florida counties, FL. Trenches dug to depth and grade for sewer laterals and septic lines, then backfilled. Free estimates.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Sewer line trenching is digging the trench a sewer or septic pipe runs in, from the house to the city sewer connection or to the "
          "septic system. Unlike most utility lines, a sewer line flows by gravity, so the trench has to hold a steady downhill slope along its "
-         "whole length. McCutcheon Services digs sewer and septic line trenches across Marion County."),
+         "whole length. McCutcheon Services digs sewer and septic line trenches across 9 Florida counties."),
  why=[("Slope matters", "Gravity lines need a steady fall from the house to the tie-in. The trench bottom is cut to carry it."),
       ("Close to the house", "Sewer runs often start beside a foundation, fence or patio. A compact excavator works tight."),
       ("Replacement runs", "When an old line has cracked or backed up, a new trench can be cut alongside or in place of it."),
@@ -76,11 +75,11 @@ dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line
 
 dict(slug="electrical-communication-trenching", group="underground", name="Electrical & Communication Line Trenching", icon="bolt", img="trailer", img2="trench-sunset",
  title="Electrical Conduit & Communication Line Trenching | Ocala, FL",
- meta="Trenching for underground electrical conduit, power to shops, barns, wells and gates, and phone, cable and fiber lines in Ocala and Marion County. Call (352) 843-3665.",
+ meta="Trenching for underground electrical conduit, power to shops, barns, wells and gates, and phone, cable and fiber lines in Ocala and across 9 Florida counties. Call (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Electrical trenching is digging the trench that underground electrical conduit or cable runs in, for example from a house or "
          "meter to a detached shop, barn, well pump, pool equipment or gate. Communication trenching does the same for phone, cable and "
-         "fiber lines. McCutcheon Services digs both in Ocala and across Marion County."),
+         "fiber lines. McCutcheon Services digs both in Ocala and across 9 Florida counties."),
  why=[("Power where you need it", "Shops, barns, garages, well pumps, pool equipment, gate openers and outbuildings."),
       ("Long runs across acreage", "Straight trenches across pasture and open ground, like the open-field work in our photos."),
       ("Depth set by code", "Electrical burial depths depend on the wiring method. The trench is cut to what your electrician specifies."),

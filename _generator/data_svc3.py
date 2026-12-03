@@ -1,11 +1,11 @@
 SERVICES3 = [
 dict(slug="grading", group="grading", name="Grading", icon="grade", img="yard-wide", img2="yard-machine",
  title="Rough & Finish Grading in Ocala, FL | McCutcheon Services",
- meta="Rough and finish grading in Ocala and Marion County that sets the right slopes and elevations for driveways, lots, lawns and building pads. Free estimates: (352) 843-3665.",
+ meta="Rough and finish grading in Ocala and across 9 Florida counties that sets the right slopes and elevations for driveways, lots, lawns and building pads. Free estimates: (352) 843-3665.",
  theirs="Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.",
  answer=("Grading is reshaping the surface of the ground to set the slopes and elevations a property needs. Rough grading moves soil to "
          "the general shape; finish grading smooths it to the final surface, ready for sod, seed, a slab or a drive. McCutcheon Services "
-         "does rough and finish grading across Ocala and Marion County."),
+         "does rough and finish grading across Ocala and 9 Florida counties."),
  why=[("Water goes the right way", "Grade decides where rain goes. Done right, it runs away from your house and off your drive."),
       ("Rough and finish", "The heavy shaping and the final smooth surface from one crew."),
       ("Lots, lawns, drives, pads", "Whole lots or just the yard behind the house."),
@@ -21,12 +21,12 @@ dict(slug="grading", group="grading", name="Grading", icon="grade", img="yard-wi
  related=["driveway-grading","building-pads","drainage","site-preparation"]),
 
 dict(slug="driveway-grading", group="grading", name="Driveway Grading", icon="road", img="driveway-sunset", img2="dirt-grade",
- title="Driveway Grading & Dirt Driveways | Ocala, Marion County FL",
- meta="Driveway grading in Ocala and Marion County: new dirt and rural drives cut in, washed-out drives regraded, and slopes set so water runs off. Call McCutcheon Services.",
+ title="Driveway Grading & Dirt Driveways | Ocala, FL & 9 Counties",
+ meta="Driveway grading in Ocala and across 9 Florida counties: new dirt and rural drives cut in, washed-out drives regraded, and slopes set so water runs off. Call McCutcheon Services.",
  theirs="Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.",
  answer=("Driveway grading is shaping the base of a driveway so it's smooth and sheds water: cutting in a new drive, or regrading an "
          "existing dirt or rural drive that has rutted, potholed or washed out. McCutcheon Services grades driveways in Ocala and across "
-         "Marion County."),
+         "9 Florida counties."),
  why=[("Built to shed water", "A drive with a crown or cross-slope drains instead of holding puddles."),
       ("New drives cut in", "Long rural drives through woods and pasture, like the one in our photo."),
       ("Washouts fixed", "Ruts, potholes and washed-out spots regraded."),
@@ -43,11 +43,11 @@ dict(slug="driveway-grading", group="grading", name="Driveway Grading", icon="ro
 
 dict(slug="drainage", group="drainage", name="Drainage Solutions", icon="drain", img="dirt-grade", img2="trench-sunset",
  title="Yard & Property Drainage Solutions | Ocala, FL",
- meta="Drainage solutions in Ocala and Marion County: French drains, culverts, swales and storm lines that keep water moving away from your property and structures. Free estimates.",
+ meta="Drainage solutions in Ocala and across 9 Florida counties: French drains, culverts, swales and storm lines that keep water moving away from your property and structures. Free estimates.",
  theirs="French drains, culverts, swales and storm lines that keep water moving away from your property and structures.",
  answer=("Property drainage is giving rainwater a planned path off your property and away from your house, drive and outbuildings, "
          "using grading, French drains, swales, culverts and storm lines. McCutcheon Services installs drainage solutions in Ocala and "
-         "across Marion County."),
+         "across 9 Florida counties."),
  why=[("Find the cause", "Standing water and washouts have a cause. We look at slope and where water comes from first."),
       ("The right fix", "A swale, a French drain, a culvert, a storm line or regrading, or a mix."),
       ("Protect structures", "Water moved away from foundations, slabs, barns and drives."),
@@ -63,11 +63,11 @@ dict(slug="drainage", group="drainage", name="Drainage Solutions", icon="drain",
  related=["french-drains","culverts-swales","grading","utility-trenching"]),
 
 dict(slug="french-drains", group="drainage", name="French Drains", icon="french", img="yard-machine", img2="trench-fence",
- title="French Drain Installation in Ocala & Marion County, FL",
- meta="French drain installation in Ocala and Marion County: gravel-filled trenches with perforated pipe that collect water and carry it away from your house and yard. Call (352) 843-3665.",
+ title="French Drain Installation in Ocala, FL & 9 Counties",
+ meta="French drain installation in Ocala and across 9 Florida counties: gravel-filled trenches with perforated pipe that collect water and carry it away from your house and yard. Call (352) 843-3665.",
  theirs="French drains, culverts, swales and storm lines that keep water moving away from your property and structures.",
  answer=("A French drain is a trench filled with gravel, usually with a perforated pipe in the bottom, that collects water from the soil or "
-         "surface and carries it to a place it can drain. McCutcheon Services digs and installs French drains in Ocala and across Marion County."),
+         "surface and carries it to a place it can drain. McCutcheon Services digs and installs French drains in Ocala and across 9 Florida counties."),
  why=[("Hidden drainage", "Water moves underground, and the surface can be grassed or graveled over."),
       ("Along houses and fences", "French drains often run beside foundations and fence lines, where our compact machine fits."),
       ("Sloped to flow", "The trench is dug with fall toward the outlet so water keeps moving."),
@@ -83,19 +83,19 @@ dict(slug="french-drains", group="drainage", name="French Drains", icon="french"
  related=["drainage","culverts-swales","grading","utility-trenching"]),
 
 dict(slug="culverts-swales", group="drainage", name="Culverts, Swales & Storm Lines", icon="culvert", img="driveway-sunset", img2="yard-wide",
- title="Culverts, Swales & Storm Line Trenching | Marion County, FL",
- meta="Culverts under driveways, swales that carry runoff and storm line trenching in Ocala and Marion County, FL. Keep water moving away from drives and structures.",
+ title="Culverts, Swales & Storm Line Trenching | Ocala, FL & 9 Counties",
+ meta="Culverts under driveways, swales that carry runoff and storm line trenching in Ocala and across 9 Florida counties, FL. Keep water moving away from drives and structures.",
  theirs="French drains, culverts, swales and storm lines that keep water moving away from your property and structures.",
  answer=("A culvert is a pipe that carries water under a driveway, road or crossing. A swale is a shallow, grassed channel that carries "
          "surface runoff. A storm line is a buried pipe that carries stormwater to an outlet. McCutcheon Services installs all three in "
-         "Ocala and across Marion County."),
+         "Ocala and across 9 Florida counties."),
  why=[("Drives that don't flood", "A culvert lets water pass under the drive instead of over it."),
       ("Swales for runoff", "Shallow, gentle channels that move water and can be mowed."),
       ("Storm lines underground", "Buried pipe carries stormwater to where it can go."),
       ("One plan", "Culverts, swales and grading planned together so water has a clear path.")],
  includes=["Driveway culverts and crossings","Swales along drives, property lines and yards","Storm line trenching","Clearing and reshaping existing swales and ditches","Grading to tie it together"],
  process=[("Trace the water", "We follow where runoff comes from and where it needs to go."),
-          ("Check the rules", "Culverts at a county road can need a permit. Check with Marion County, or ask us when you call."),
+          ("Check the rules", "Culverts at a county road can need a permit. Check with your county, or ask us when you call."),
           ("Dig and set", "Swales are shaped, and trenches are dug for culverts and storm lines."),
           ("Backfill and grade", "Pipes are covered and the ground is graded to feed them.")],
  faqs=[("Do I need a culvert under my driveway?", "If water crosses your driveway, or the drive sits across a ditch or swale, a culvert lets the water pass underneath instead of washing over or out the drive."),
@@ -104,11 +104,11 @@ dict(slug="culverts-swales", group="drainage", name="Culverts, Swales & Storm Li
  related=["drainage","french-drains","driveway-grading","grading"]),
 
 dict(slug="land-clearing", group="sitework", name="Land Clearing", icon="tree", img="yard-wide", img2="hero-palms",
- title="Land Clearing in Ocala & Marion County, FL | McCutcheon Services",
- meta="Land clearing in Ocala and Marion County: brush, small trees, stumps and debris cleared from lots, homesites, pastures and drives. Free estimates: (352) 843-3665.",
+ title="Land Clearing in Ocala, FL & 9 Counties | McCutcheon Services",
+ meta="Land clearing in Ocala and across 9 Florida counties: brush, small trees, stumps and debris cleared from lots, homesites, pastures and drives. Free estimates: (352) 843-3665.",
  theirs="Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.",
  answer=("Land clearing is removing brush, small trees, stumps and debris from land so it can be built on, farmed, fenced or used. "
-         "McCutcheon Services clears homesites, lots, pastures, fence lines and driveway routes in Ocala and across Marion County, and keeps "
+         "McCutcheon Services clears homesites, lots, pastures, fence lines and driveway routes in Ocala and across 9 Florida counties, and keeps "
          "the trees you want to keep."),
  why=[("Keep the good trees", "Clearing around palms and keeper oaks, like the yards in our photos."),
       ("Homesites and acreage", "Newly bought land, overgrown lots and pasture edges."),
@@ -126,11 +126,11 @@ dict(slug="land-clearing", group="sitework", name="Land Clearing", icon="tree", 
 
 dict(slug="site-preparation", group="sitework", name="Site Preparation, Demo Prep & Hauling", icon="site", img="trailer", img2="dirt-grade",
  title="Site Preparation & Site Work Contractor | Ocala, FL",
- meta="Site work in Ocala and Marion County: clearing, demolition prep, hauling and full site preparation to get your project ready for construction. Free estimates.",
+ meta="Site work in Ocala and across 9 Florida counties: clearing, demolition prep, hauling and full site preparation to get your project ready for construction. Free estimates.",
  theirs="Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.",
  answer=("Site preparation is everything that has to happen to raw or existing land before construction starts: clearing, demolition prep, "
          "hauling, excavation, grading, pads, drainage and utility trenches. McCutcheon Services does full site preparation in Ocala and across "
-         "Marion County, so one crew handles the dirt work from start to finish."),
+         "9 Florida counties, so one crew handles the dirt work from start to finish."),
  why=[("One crew, start to finish", "Clearing, digging, grading, drainage and utility trenches without juggling subs."),
       ("Builder schedules", "We show up when we say we will, so the next trade can start on time."),
       ("Hauling included", "Hauling is part of our site work, so fill, spoil and debris don't sit on your site."),

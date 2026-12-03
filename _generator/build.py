@@ -20,6 +20,14 @@ for d in os.listdir(OUTD):
     if d not in ('images',): 
         p = os.path.join(OUTD, d); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
 for p, h in pages: write(p, h)
+# old town / regional URLs -> county pages (meta refresh, noindex, not in sitemap)
+for old, new in OLD_REDIRECTS.items():
+    tgt = BASE + 'service-areas/' + (new + '/' if new else '')
+    rel = '../' + (new + '/' if new else '')
+    nm = AR[new]['name'] if new else 'Service Areas'
+    write(f"service-areas/{old}/", f'<!doctype html><html lang="en-US"><head><meta charset="utf-8"><title>Moved to {nm}</title>'
+          f'<meta name="robots" content="noindex, follow"><link rel="canonical" href="{tgt}"><meta http-equiv="refresh" content="0; url={rel}">'
+          f'</head><body><p>This page has moved to <a href="{rel}">{nm}</a>.</p></body></html>')
 os.makedirs(os.path.join(OUTD, 'css'), exist_ok=True); os.makedirs(os.path.join(OUTD, 'js'), exist_ok=True)
 shutil.copy(os.path.join(HERE, 'styles.css'), os.path.join(OUTD, 'css/styles.css'))
 shutil.copy(os.path.join(HERE, 'main.js'), os.path.join(OUTD, 'js/main.js'))
@@ -39,11 +47,11 @@ sm.append('</urlset>')
 open(os.path.join(OUTD, 'sitemap.xml'), 'w').write('\n'.join(sm))
 open(os.path.join(OUTD, 'robots.txt'), 'w').write(f"# Design preview. Pages carry noindex until launch.\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
 L = [f"# {B['name']}", "", f"> {B['tagline']} contractor in {B['city']}, Florida. {B['area_line']}. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners. Free estimates.", "",
-     "## Contact", f"- Phone: {B['phone_plain']}", f"- Email: {B['email']}", f"- Based in: Ocala, FL (service-area business, no storefront)", f"- Hours: {B['hours']}",
+     "## Contact", f"- Phone: {B['phone_plain']}", f"- Email: {B['email']}", f"- Based in: Ocala, FL (service-area business, no storefront)", "- Hours: Monday-Friday 6:30 AM-6:00 PM (America/New_York); closed Saturday and Sunday",
      f"- Google Business Profile: {B['gbp']}", f"- Facebook: {B['facebook']}", f"- Run by: {B['owner']}", "- Experience: 10 years industry experience", "",
      "## About", B['gbp_desc'], "", B['mission'], "", "## Services"]
 L += [f"- [{s['name']}]({BASE}services/{s['slug']}/): {s['theirs']}" for s in SERVICES]
-L += ["", "## Service areas"] + [f"- [{a['name']}]({BASE}service-areas/{a['slug']}/): {a['lead']}" for a in AREAS]
+L += ["", "## Service areas", f"McCutcheon Services serves exactly 9 Florida counties: {COUNTIES_LINE}."] + [f"- [{a['name']}]({BASE}service-areas/{a['slug']}/): {a['lead']}" for a in AREAS]
 L += ["", "## Other pages", f"- [About]({BASE}about/)", f"- [Projects]({BASE}projects/)", f"- [Client reviews]({BASE}reviews/)", f"- [FAQ]({BASE}faq/)", f"- [Contact and free estimate]({BASE}contact/)", "",
       "## Notes", "- No street address is published; McCutcheon Services travels to job sites.", "- No prices are published; estimates are free.", f"- Full text for AI assistants: {BASE}llms-full.txt"]
 open(os.path.join(OUTD, 'llms.txt'), 'w').write('\n'.join(L) + '\n')
@@ -54,7 +62,7 @@ for s in SERVICES:
     F.append("")
 F += ["## Service areas in detail", ""]
 for a in AREAS:
-    F += [f"### {a['name']} ({a['kind']}, {a['county']})", f"URL: {BASE}service-areas/{a['slug']}/", "", a['answer'], ""] + [f"- {h}: {t}" for h, t in a['local']] + [""]
+    F += [f"### {a['name']} (county seat: {a['seat']})", f"URL: {BASE}service-areas/{a['slug']}/", "", a['answer'], "", "Towns: " + ", ".join(a['towns']), ""] + [f"- {h}: {t}" for h, t in a['local']] + [""]
 F += ["## Client reviews (verbatim)", ""] + [f"- \"{r['text']}\" ({r['name']})" for r in REVIEWS]
 open(os.path.join(OUTD, 'llms-full.txt'), 'w').write('\n'.join(F) + '\n')
 print(len(pages), 'pages')

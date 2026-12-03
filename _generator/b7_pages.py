@@ -18,8 +18,8 @@ def about():
 <div class="ctas"><a class="btn" href="{R}contact/#estimate">Get a free estimate {ic("arrow")}</a><a class="btn ln" href="{TEL}">{ic("phone")} {B["phone_plain"]}</a></div></div>
 <div data-r style="--d:1"><img class="badge-logo" src="{R}images/logo-badge.webp" alt="McCutcheon Services, LLC. badge logo: excavator, Underground Utility &amp; Excavation, water, sewer, electrical, drainage systems, utility trenching, Mark McCutcheon, 352-843-3665" loading="lazy" width="800" height="800"></div></div></section>
 <section class="sec dark on-dark"><div class="wrap"><div class="sh" data-r><span class="kick o">What we stand for</span><h2>How we work</h2></div><div class="why">{v}</div></div></section>
-<section class="sec gy"><div class="wrap split"><div class="frame" data-r>{img("operator-field")}<span class="cap">{E(PHOTOS["operator-field"][1])}</span></div>
-<div data-r style="--d:1"><span class="kick o">Equipment</span><h2>The right equipment for every job</h2><p class="lead">A Kubota KX030-4 compact excavator with a dozer blade does the digging, trenching, loading and back-dragging. It travels on our flatbed trailer, so it gets to job sites across Marion and surrounding counties.</p>
+<section class="sec gy"><div class="wrap split"><div class="frame" data-r>{img("operator-field")}</div>
+<div data-r style="--d:1"><span class="kick o">Equipment</span><h2>The right equipment for every job</h2><p class="lead">A Kubota KX030-4 compact excavator with a dozer blade does the digging, trenching, loading and back-dragging. It travels on our flatbed trailer, so it gets to job sites in all 9 counties we serve.</p>
 <p>Compact equipment fits through gates, between palms and along fence lines on residential lots, and still handles long utility runs across open acreage.</p></div></div></section>
 <section class="sec"><div class="wrap split"><div data-r><span class="kick o">Who we work for</span><h2>Builders, contractors and property owners</h2>
 <ul class="checks" style="margin-top:16px"><li>{ic("check")}<span>Homeowners who need a trench, a drain, a pad or a yard regraded</span></li><li>{ic("check")}<span>Property owners clearing and prepping newly acquired land</span></li><li>{ic("check")}<span>Builders and general contractors who need dependable dirt work on schedule</span></li><li>{ic("check")}<span>Electricians, plumbers and other trades who need a trench dug and backfilled</span></li><li>{ic("check")}<span>Commercial and residential projects</span></li></ul></div>
@@ -39,9 +39,9 @@ def projects():
 <div class="cards">{"".join(svc_card(SV[x], i) for i, x in enumerate(["utility-trenching","land-clearing","grading","driveway-grading","building-pads","site-preparation"]))}</div></div></section>
 {cta_band()}'''
     gal_ld = {"@context":"https://schema.org","@type":"ImageGallery","name":"McCutcheon Services project photos","url":BASE+"projects/",
-              "image":[{"@type":"ImageObject","contentUrl":BASE+f"images/{k}.webp","caption":PHOTOS[k][1],"description":PHOTOS[k][0]} for k in GAL]}
+              "image":[{"@type":"ImageObject","contentUrl":BASE+f"images/{k}.webp","description":PHOTOS[k][0]} for k in GAL]}
     return page("projects/", "Projects: Excavation, Trenching & Grading Photos | McCutcheon Services",
-                "Photos of completed excavation, utility trenching, grading, drainage and site work by McCutcheon Services, LLC. in Ocala and Marion County, FL.",
+                "Photos of completed excavation, utility trenching, grading, drainage and site work by McCutcheon Services, LLC. in Ocala and across 9 Florida counties.",
                 body, cur="projects/", extra_ld=[gal_ld, crumbs_ld(cr)])
 
 def reviews():
@@ -53,7 +53,7 @@ def reviews():
 <ul class="checks" style="margin-top:16px"><li>{ic("check")}<span><b>Showing up.</b> &ldquo;Showed up when he said he would.&rdquo; &ldquo;Showed up when scheduled.&rdquo;</span></li>
 <li>{ic("check")}<span><b>Skilled work.</b> &ldquo;Conscientious and skilled.&rdquo; &ldquo;A skilled job well done.&rdquo;</span></li>
 <li>{ic("check")}<span><b>Fair pricing.</b> &ldquo;Professional, fair.&rdquo; &ldquo;At a fair price.&rdquo;</span></li></ul></div>
-<div class="frame" data-r style="--d:1">{img("trench-sunset")}<span class="cap">{E(PHOTOS["trench-sunset"][1])}</span></div></div></section>
+<div class="frame" data-r style="--d:1">{img("trench-sunset")}</div></div></section>
 {cta_band(h="Worked with us?", p="We'd be grateful for a Google review. And if you're planning a project, the estimate is free.")}'''
     return page("reviews/", "Client Reviews | McCutcheon Services, LLC. Ocala, FL",
                 "Read what clients say about McCutcheon Services: clearing, digging and a 200-foot utility trench, done by Mark on schedule and at a fair price.",
@@ -79,17 +79,17 @@ def faq_page():
         blocks += f'<div class="grp" id="faq-{i}" style="scroll-margin-top:100px"><div class="grp-h" data-r><h3>{E(t)}</h3><p>{len(qs)} questions</p></div>{faq_html(qs)}</div>'
     jump = ''.join(f'<a href="#faq-{i}">{E(t)}</a>' for t, i, _ in sections)
     body = f'''<section class="phero"><div class="phero-bg">{img("dirt-grade","100vw",lazy=False)}</div><div class="wrap">{crumbs_html(cr)}<span class="kick o">FAQ</span><h1>Excavation &amp; utility trenching questions, answered</h1>
-<p class="lead">Short, direct answers about trenching, excavation, grading, drainage, site work and digging safely in Marion County.</p></div></section>
+<p class="lead">Short, direct answers about trenching, excavation, grading, drainage, site work and digging safely in Florida.</p></div></section>
 <section class="sec gy"><div class="wrap" style="max-width:980px"><div class="jump">{jump}</div>{blocks}</div></section>
 {cta_band(h="Still have a question?", p="Call and ask. Estimates are free.")}'''
     return page("faq/", "FAQ: Excavation, Utility Trenching, Grading & Drainage | Ocala, FL",
-                f"{len(allf)} answers about utility trenching, excavation, grading, drainage, site work and calling 811 before digging in Ocala and Marion County, FL.",
+                f"{len(allf)} answers about utility trenching, excavation, grading, drainage, site work and calling 811 before digging in Ocala and across 9 Florida counties.",
                 body, cur="faq/", extra_ld=[crumbs_ld(cr), faq_ld(allf)])
 
 def contact():
     cr = [("Home",""),("Contact Us","contact/")]
     body = f'''<section class="phero"><div class="phero-bg">{img("trailer","100vw",lazy=False)}</div><div class="wrap">{crumbs_html(cr)}<span class="kick o">Contact us</span><h1>Let&rsquo;s Talk About Your Project</h1>
-<p class="lead">McCutcheon Services, LLC. is ready to help with your excavation and site work needs. Serving Marion and surrounding counties, we provide dependable service for builders, contractors, and property owners.</p>
+<p class="lead">McCutcheon Services, LLC. is ready to help with your excavation and site work needs. Serving Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake and Volusia counties, we provide dependable service for builders, contractors, and property owners.</p>
 <div class="ctas"><a class="btn" href="{TEL}">{ic("phone")} Call {B["phone_plain"]}</a><a class="btn ghost" href="{MAIL}">{ic("mail")} Email us</a></div></div></section>
 <section class="sec cr" id="estimate" style="scroll-margin-top:70px"><div class="wrap split" style="align-items:start">
 <div class="ccard" data-r><h2 style="font-size:38px">Request a free estimate</h2><p>Tell us about your project and McCutcheon Services will provide a free estimate.</p>{quote_form("cq")}</div>
@@ -97,7 +97,7 @@ def contact():
 <div class="ci">{ic("phone")}<div><b>Call</b><a href="{TEL}" style="font-size:24px">{B["phone_plain"]}</a></div></div>
 <div class="ci">{ic("mail")}<div><b>Email</b><a href="{MAIL}" style="word-break:break-all">{B["email"]}</a></div></div>
 <div class="ci">{ic("pin")}<div><b>Based in</b>Ocala, Florida · {E(B["area_line"])}<br><a href="{R}service-areas/">See all service areas</a></div></div>
-<div class="ci">{ic("clock")}<div><b>Hours</b>{B["hours"]}, every day</div></div>
+<div class="ci">{ic("clock")}<div><b>Hours</b>Monday–Friday 6:30 AM–6:00 PM<br>Saturday–Sunday closed<br>{OPEN}</div></div>
 <div class="ci">{ic("google")}<div><b>Google Business Profile</b><a href="{B["gbp"]}" target="_blank" rel="noopener">McCutcheon Services, LLC. on Google Maps</a></div></div>
 <div class="ci">{ic("fb")}<div><b>Facebook</b><a href="{B["facebook"]}" target="_blank" rel="noopener">McCutcheon Services on Facebook</a></div></div>
 <div class="mapf"><iframe src="https://maps.google.com/maps?cid={B["cid"]}&amp;z=11&amp;output=embed" title="Map: McCutcheon Services, LLC., Ocala, FL service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>

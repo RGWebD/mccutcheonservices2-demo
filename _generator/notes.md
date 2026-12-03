@@ -32,3 +32,11 @@ Ocala, Silver Springs (GBP/Google overview base area), Belleview, Dunnellon, McI
 
 ## Photos used
 hero-palms (Wix hero), operator-field (g02), trench-pipe (g03), driveway-sunset, dirt-grade, trailer (g06), yard-machine, trench-sunset (g08), trench-fence, yard-wide (g10). Logos: Wix transparent header logo (upscaled in WEB-15), Wix phone lockup (footer), GBP badge (About, owner chip, favicons, OG). Nothing blurred: no plates, bystanders or other businesses visible. Operator in g02 seen in profile at small size (not identified on the page).
+
+## 2026-12-03 client edits (via Reese)
+- Service areas = exactly 9 counties: Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake, Volusia (one page each, data_areas.py). County copy uses general geography only (seats, towns, rivers/lakes/springs/coast); no claimed past jobs per county.
+- Old town pages (ocala, silver-springs, belleview, dunnellon, mcintosh, reddick) meta-refresh to /service-areas/marion-county/; surrounding-counties -> /service-areas/. Stubs are noindex and out of the sitemap.
+- Hours: Mon-Fri 6:30 AM-6:00 PM, closed Sat-Sun (client). Live open/closed badge in main.js (America/New_York).
+- Email: Mccutcheonservicesllc@gmail.com (client casing).
+- Quote forms POST via FormSubmit AJAX to https://formsubmit.co/ajax/Mccutcheonservicesllc@gmail.com (client-requested exception to the no-live-forms rule). First submission triggers a one-time FormSubmit activation email to that inbox. Never test-submit from QA.
+- Removed: all photo captions (gallery, frames, lightbox, ImageObject caption), the orange stats block.

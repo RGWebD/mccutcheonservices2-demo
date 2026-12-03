@@ -3,7 +3,7 @@ from data_biz import BASE, BIZ, REVIEWS, PHOTOS, PORTRAIT
 from data_svc1 import GROUPS, SERVICES
 from data_svc2 import SERVICES2
 from data_svc3 import SERVICES3
-from data_areas import AREAS
+from data_areas import AREAS, COUNTIES_LINE, OLD_REDIRECTS
 SERVICES = SERVICES + SERVICES2 + SERVICES3
 SV = {s['slug']: s for s in SERVICES}
 AR = {a['slug']: a for a in AREAS}
@@ -12,6 +12,7 @@ E = html.escape
 B = BIZ
 TEL = f"tel:{B['tel']}"
 MAIL = f"mailto:{B['email']}"
+OPEN = '<span class="obadge" data-open hidden></span>'
 R = '@@/'  # replaced with the relative root prefix per page
 
 ICONS = {
@@ -56,9 +57,7 @@ def area_url(a): return f"{R}service-areas/{a}/"
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 def biz_ld():
-    area = [{"@type": "City", "name": f"{a['name']}, FL"} for a in AREAS if a['kind'] in ('City','Town','Community')]
-    area.append({"@type": "AdministrativeArea", "name": "Marion County, FL"})
-    area += [{"@type": "AdministrativeArea", "name": f"{c}, FL"} for c, _ in AR['surrounding-counties']['counties']]
+    area = [{"@type": "AdministrativeArea", "name": f"{a['name']}, FL", "url": BASE + f"service-areas/{a['slug']}/"} for a in AREAS]
     return {
       "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": BASE + "#business",
       "name": B['name'], "alternateName": B['short'], "description": B['gbp_desc'], "slogan": "Quality work. Dependable service.",
@@ -66,7 +65,7 @@ def biz_ld():
       "image": [BASE + "images/og-badge.jpg", BASE + "images/hero-palms.webp"], "logo": BASE + "images/og-badge.jpg",
       "address": {"@type": "PostalAddress", "addressLocality": B['city'], "addressRegion": B['region'], "addressCountry": "US"},
       "areaServed": area,
-      "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}],
+      "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:30", "closes": "18:00"}],
       "sameAs": [B['gbp'], B['facebook']], "hasMap": B['gbp'],
       "knowsAbout": [s['name'] for s in SERVICES],
       "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Underground utility & excavation services",

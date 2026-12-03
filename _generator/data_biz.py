@@ -6,16 +6,17 @@ BIZ = dict(
     tagline="Underground Utility & Excavation",
     category="Excavating contractor",
     phone="(352) 843-3665", phone_plain="352-843-3665", tel="+13528433665",
-    email="McCutcheonServicesLLC@gmail.com",
+    email="Mccutcheonservicesllc@gmail.com",
     city="Ocala", region="FL", region_full="Florida",
     owner="Mark McCutcheon",
-    area_line="Serving Marion and surrounding counties",
+    area_line="Serving Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake & Volusia counties",
+    area_short="9 counties across Central & North Central Florida",
     cid="12753711808524810989",
     gbp="https://www.google.com/maps?cid=12753711808524810989",
     gbp_review="https://search.google.com/local/writereview?placeid=",  # unused (no place id)
     lat=29.174022, lng=-82.140464,
     facebook="https://www.facebook.com/profile.php?id=61593687506713",
-    hours="Open 24 hours",
+    hours="Mon–Fri 6:30 AM–6:00 PM · Sat–Sun closed",
     exp="10",
     gbp_desc=("McCutcheon Services, LLC. specializes in underground utility and excavation services. "
               "We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching. "

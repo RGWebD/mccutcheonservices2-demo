@@ -1,12 +1,12 @@
 # McCutcheon Services, LLC.
 
-> Underground Utility & Excavation contractor in Ocala, Florida. Serving Marion and surrounding counties. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners. Free estimates.
+> Underground Utility & Excavation contractor in Ocala, Florida. Serving Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake & Volusia counties. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners. Free estimates.
 
 ## Contact
 - Phone: 352-843-3665
-- Email: McCutcheonServicesLLC@gmail.com
+- Email: Mccutcheonservicesllc@gmail.com
 - Based in: Ocala, FL (service-area business, no storefront)
-- Hours: Open 24 hours
+- Hours: Monday-Friday 6:30 AM-6:00 PM (America/New_York); closed Saturday and Sunday
 - Google Business Profile: https://www.google.com/maps?cid=12753711808524810989
 - Facebook: https://www.facebook.com/profile.php?id=61593687506713
 - Run by: Mark McCutcheon
@@ -35,14 +35,16 @@ McCutcheon Services provides dependable, high-quality excavation and site work s
 - [Site Preparation, Demo Prep & Hauling](https://rgwebd.github.io/mccutcheonservices2-demo/services/site-preparation/): Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.
 
 ## Service areas
-- [Ocala](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/ocala/): Ocala is home base. McCutcheon Services, LLC. digs, trenches, grades and clears for homeowners, builders and contractors all over town.
-- [Silver Springs](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/silver-springs/): Silver Springs is right in our backyard. We clear, grade, trench and dig on homesites and acreage on Ocala's east side and out toward the forest.
-- [Belleview](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/belleview/): South of Ocala, Belleview's mix of established neighborhoods and newer homesites keeps trenching, grading and drainage in steady demand.
-- [Dunnellon](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/dunnellon/): In southwest Marion County, Dunnellon's river lots and wooded homesites call for careful digging and drainage that works.
-- [McIntosh](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/mcintosh/): Up in north Marion County, McIntosh's farms, groves and historic homes need dirt work done with care.
-- [Reddick](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/reddick/): North of Ocala, Reddick is farm and horse country. That means long utility runs, ponds, drives and pads.
-- [Marion County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/marion-county/): Marion County is our county. From Ocala out to the forest, the rivers and the horse farms, this is where we work.
-- [Surrounding Counties](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/surrounding-counties/): We're based in Marion County and serve the surrounding counties too. The machine travels on our own trailer.
+McCutcheon Services serves exactly 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia counties.
+- [Marion County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/marion-county/): Marion County is home base. We dig, trench, grade and clear from Ocala out to the forest, the rivers and the horse farms.
+- [Alachua County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/alachua-county/): North of Marion, Alachua County mixes Gainesville neighborhoods with farms and wooded acreage. We bring the same crew and the same equipment.
+- [Levy County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/levy-county/): West of Marion, Levy County runs from Williston's farms to the Gulf coast. Big lots, long runs and plenty of clearing.
+- [Putnam County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/putnam-county/): Northeast of Marion, Putnam County is river and lake country, from Palatka on the St. Johns to the lakes around Interlachen.
+- [Flagler County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/flagler-county/): On the Atlantic coast, Flagler County's Palm Coast neighborhoods and Bunnell's open land both need dirt work done right.
+- [Citrus County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/citrus-county/): Southwest of Marion, Citrus County runs from the lakes around Inverness to the springs at Crystal River and Homosassa.
+- [Sumter County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/sumter-county/): South of Marion, Sumter County mixes fast-growing communities around The Villages and Wildwood with farms and ranch land.
+- [Lake County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/lake-county/): Southeast of Marion, Lake County lives up to its name. Lakefront lots and rolling hills both need grading and drainage that work.
+- [Volusia County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/volusia-county/): From the St. Johns River at DeLand to the Atlantic at Daytona and New Smyrna, Volusia County keeps trenching, grading and drainage in demand.
 
 ## Other pages
 - [About](https://rgwebd.github.io/mccutcheonservices2-demo/about/)

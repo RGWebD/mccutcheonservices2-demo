@@ -42,8 +42,8 @@ $$('[data-loc]').forEach(w=>{const tabs=$$('[role=tab]',w),pan=$('.lpanel',w);le
  tabs.forEach((t,k)=>{t.addEventListener('click',()=>{auto=false;sel(k)});t.addEventListener('keydown',e=>{const m={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(m){e.preventDefault();auto=false;sel(i+m,1)}else if(e.key==='Home'){auto=false;sel(0,1)}else if(e.key==='End'){auto=false;sel(tabs.length-1,1)}})});
  const vio=new IntersectionObserver(es=>{es.forEach(e=>{clearInterval(tm);if(e.isIntersecting&&auto)tm=setInterval(()=>auto?sel(i+1):clearInterval(tm),3200)})});vio.observe(w);sel(0)});
 // lightbox
-const lb=$('.tlb');if(lb){const im=$('img',lb),cp=$('p',lb);let list=[],k=0,last;
- const show=n=>{k=(n+list.length)%list.length;const b=list[k];im.src=b.dataset.full;im.alt=$('img',b).alt;cp.textContent=b.dataset.cap||''};
+const lb=$('.tlb');if(lb){const im=$('img',lb);let list=[],k=0,last;
+ const show=n=>{k=(n+list.length)%list.length;const b=list[k];im.src=b.dataset.full;im.alt=$('img',b).alt};
  const close=()=>{lb.hidden=true;im.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
  $$('.gal button').forEach(b=>b.addEventListener('click',()=>{list=$$('button',b.closest('.gal'));last=b;lb.hidden=false;document.body.style.overflow='hidden';show(list.indexOf(b));$('.x',lb).focus()}));
  $('.x',lb).onclick=close;$('.pr',lb).onclick=()=>show(k-1);$('.nx',lb).onclick=()=>show(k+1);
@@ -51,16 +51,28 @@ const lb=$('.tlb');if(lb){const im=$('img',lb),cp=$('p',lb);let list=[],k=0,last
  document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);
   if(e.key==='Tab'){const f=$$('button',lb);const a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
  let sx=null;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{if(sx==null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(k+(d<0?1:-1));sx=null})}
-// quote forms -> prefilled email (nothing is submitted anywhere)
-$$('form[data-quote]').forEach(f=>{const to=f.dataset.mailto;const out=$('.pvout',f);
+// quote forms -> FormSubmit AJAX (client-requested; sends to the business inbox)
+$$('form[data-quote]').forEach(f=>{const st=$('.fstat',f),btn=$('button[type=submit]',f),lbl=btn.innerHTML;
  const q=new URLSearchParams(location.search);if(q.get('service')&&f.service){[...f.service.options].forEach(o=>{if(o.value===q.get('service'))f.service.value=o.value})}
  if(q.get('area')&&f.loc)f.loc.value=q.get('area');
- f._build=()=>{const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();const type=(f.querySelector('input[name=type]:checked')||{}).value||'';
-  const lines=['Hi Mark,','',"I'd like a free estimate.",'','Project type: '+(type||'-'),'Service: '+(v('service')||'-'),'Location: '+(v('loc')||'-'),'','Details: '+(v('msg')||'-'),'','Name: '+([v('fn'),v('ln')].filter(Boolean).join(' ')||'-'),'Phone: '+(v('ph')||'-'),'Email: '+(v('em')||'-')];
-  return{subject:'Free estimate request'+(v('service')?' - '+v('service'):'')+(v('loc')?' ('+v('loc')+')':''),body:lines.join('\n')}};
- f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const m=f._build();if(out){out.textContent=m.body;out.style.display='block'}
-  location.href='mailto:'+to+'?subject='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body)});
- const cb=$('[data-copy]',f);cb&&cb.addEventListener('click',()=>{const m=f._build();navigator.clipboard&&navigator.clipboard.writeText(m.body).then(()=>{cb.textContent='Copied';setTimeout(()=>cb.textContent='Copy details',1600)});if(out){out.textContent=m.body;out.style.display='block'}})});
+ const say=(ok,h)=>{st.hidden=false;st.className='fstat '+(ok?'ok':'err');st.innerHTML=h};
+ f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;
+  const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();if(v('_honey'))return;
+  const type=(f.querySelector('input[name=type]:checked')||{}).value||'';
+  const d={_subject:'Free estimate request - '+(v('service')||'General')+(v('loc')?' ('+v('loc')+')':''),_template:'table',_captcha:'false',
+   'Project type':type||'-','Name':[v('fn'),v('ln')].filter(Boolean).join(' ')||'-','Phone':v('ph')||'-','Email':v('em')||'-',
+   'Service needed':v('service')||'-','Project location':v('loc')||'-','Project details':v('msg')||'-','Sent from':location.href};
+  if(v('em'))d._replyto=v('em');
+  btn.disabled=true;btn.textContent='Sending…';st.hidden=true;
+  fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
+   .then(r=>r.json().then(j=>({r,j}))).then(({r,j})=>{if(!r.ok||String(j.success)==='false')throw new Error(j.message||'failed');
+    f.reset();say(true,'<b>Thanks! Your request was sent.</b> McCutcheon Services will get back to you during business hours (Mon–Fri 6:30 AM–6 PM). For anything urgent, call <a href="tel:+13528433665">352-843-3665</a>.')})
+   .catch(()=>say(false,'<b>Sorry, that didn&rsquo;t go through.</b> Please call <a href="tel:+13528433665">352-843-3665</a> or email <a href="mailto:Mccutcheonservicesllc@gmail.com">Mccutcheonservicesllc@gmail.com</a>.'))
+   .finally(()=>{btn.disabled=false;btn.innerHTML=lbl})})});
+// live open/closed badge: Mon-Fri 6:30 AM-6:00 PM, America/New_York
+const ob=$$('[data-open]');if(ob.length){const upd=()=>{let p={};try{new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value)}catch(e){return}
+ const m=(+p.hour%24)*60+(+p.minute),wd=!['Sat','Sun'].includes(p.weekday),open=wd&&m>=390&&m<1080;
+ ob.forEach(b=>{b.hidden=false;b.classList.toggle('on',open);b.textContent=open?'Open now':'Closed now'})};upd();setInterval(upd,60000)}
 // year
 $$('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
 })();

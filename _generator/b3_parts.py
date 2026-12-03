@@ -26,7 +26,7 @@ def gallery(keys=GAL, lay=None):
     out = []
     for k in keys:
         alt, cap = PHOTOS[k]
-        out.append(f'<button class="{L.get(k,"")}" data-full="{R}images/{k}.webp" data-cap="{E(cap)}" aria-label="Open photo: {E(cap)}"><figure style="margin:0;height:100%">{img(k,"(max-width:760px) 50vw, 25vw")}<figcaption>{E(cap)}</figcaption></figure></button>')
+        out.append(f'<button class="{L.get(k,"")}" data-full="{R}images/{k}.webp" aria-label="Open photo: {E(alt)}">{img(k,"(max-width:760px) 50vw, 25vw")}</button>')
     return '<div class="gal mas">' + ''.join(out) + '</div>'
 
 def review_cards(rs=REVIEWS, cls=''):
@@ -36,28 +36,27 @@ def review_cards(rs=REVIEWS, cls=''):
 def gbp_link(txt="Find McCutcheon Services on Google"):
     return f'<a class="gbp" href="{B["gbp"]}" target="_blank" rel="noopener">{ic("google")}<span><b>{E(txt)}</b><br><small>Google Business Profile · Be the first to leave a Google review</small></span></a>'
 
-# stylized Marion County map
-PTS = {"ocala":(29.187,-82.140),"silver-springs":(29.216,-82.057),"belleview":(29.055,-82.062),"dunnellon":(29.049,-82.461),"mcintosh":(29.449,-82.220),"reddick":(29.369,-82.199)}
+# stylized 9-county service map (pins at approximate county centers)
+PTS = {"levy-county":(29.28,-82.78),"alachua-county":(29.67,-82.36),"putnam-county":(29.61,-81.74),"flagler-county":(29.47,-81.29),
+       "marion-county":(29.21,-82.06),"citrus-county":(28.85,-82.52),"sumter-county":(28.70,-82.08),"lake-county":(28.76,-81.71),"volusia-county":(29.06,-81.15)}
 def proj(lat, lng):
-    x = (lng + 82.56) / (82.56 - 81.62) * 860 + 70
-    y = (29.55 - lat) / (29.55 - 28.95) * 560 + 40
+    x = (lng + 83.0) / (83.0 - 80.95) * 820 + 90
+    y = (29.85 - lat) / (29.85 - 28.55) * 520 + 60
     return round(x), round(y)
 def area_map():
-    outline = [(29.52,-82.53),(29.52,-81.74),(29.44,-81.66),(29.30,-81.64),(29.10,-81.68),(28.96,-81.66),(28.96,-82.30),(29.00,-82.46),(29.06,-82.53),(29.28,-82.54)]
-    pts = ' '.join(f'{x},{y}' for x, y in (proj(*p) for p in outline))
-    pins = []
-    for k, (la, lo) in PTS.items():
-        x, y = proj(la, lo); a = AR[k]
-        hq = ' hq' if k == 'ocala' else ''
-        dx = -20 if k in ('silver-springs',) else 20
-        anchor = 'end' if k in ('silver-springs',) else 'start'
-        dy = -18 if k == 'silver-springs' else 10
+    pins, links = [], []
+    order = list(PTS)
+    for k in order:
+        la, lo = PTS[k]; x, y = proj(la, lo); a = AR[k]
+        if k != 'marion-county':
+            hx, hy = proj(*PTS['marion-county'])
+            links.append(f'<line x1="{hx}" y1="{hy}" x2="{x}" y2="{y}" stroke="#F08234" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 6"/>')
+        hq = ' hq' if k == 'marion-county' else ''
+        nm = a["name"].replace(" County", "")
         pins.append(f'<g class="pin{hq}"><a href="{area_url(k)}"><circle class="pulse" cx="{x}" cy="{y}" r="18"></circle><circle class="p" cx="{x}" cy="{y}" r="12"></circle>'
-                    f'<text x="{x+dx}" y="{y+dy}" text-anchor="{anchor}">{E(a["name"])}</text></a></g>')
-    fx, fy = proj(29.20, -81.80)
-    return (f'<div class="mapw" data-r><svg viewBox="0 0 1000 640" role="img" aria-label="Stylized map of Marion County, Florida showing Ocala, Silver Springs, Belleview, Dunnellon, McIntosh and Reddick">'
-      f'<defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="10" stroke="#3f4a3a" stroke-width="3"/></pattern></defs>'
-      f'<polygon points="{pts}" fill="#353535" stroke="#F08234" stroke-width="3" stroke-dasharray="10 6"/>'
-      f'<ellipse cx="{fx}" cy="{fy}" rx="150" ry="150" fill="url(#hatch)" opacity=".8"/><text x="{fx}" y="{fy+4}" text-anchor="middle" fill="#9fae95" style="font:400 22px var(--f);letter-spacing:.12em">OCALA NATIONAL FOREST</text>'
-      f'<text x="70" y="40" fill="#aaa" style="font:400 20px var(--f);letter-spacing:.2em">MARION COUNTY · FLORIDA</text>'
-      + ''.join(pins) + '</svg><span class="note">Stylized, approximate positions, not to scale</span></div>')
+                    f'<text x="{x}" y="{y+40}" text-anchor="middle">{E(nm)}</text></a></g>')
+    return (f'<div class="mapw" data-r><svg viewBox="0 0 1000 640" role="img" aria-label="Stylized map of the 9 Florida counties McCutcheon Services serves: Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake and Volusia">'
+      f'<rect x="20" y="20" width="960" height="600" rx="18" fill="#353535" stroke="#F08234" stroke-width="3" stroke-dasharray="10 6"/>'
+      f'<text x="60" y="70" fill="#aaa" style="font:400 20px var(--f);letter-spacing:.2em">9 COUNTIES · CENTRAL &amp; NORTH CENTRAL FLORIDA</text>'
+      f'<text x="60" y="590" fill="#8a9" style="font:400 16px var(--f);letter-spacing:.2em">&#8592; GULF</text><text x="940" y="590" text-anchor="end" fill="#8a9" style="font:400 16px var(--f);letter-spacing:.2em">ATLANTIC &#8594;</text>'
+      + ''.join(links) + ''.join(pins) + '</svg><span class="note">Stylized, approximate county positions, not to scale · Home base: Ocala, Marion County</span></div>')
