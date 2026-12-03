@@ -321,3 +321,4 @@ a.card:hover{transform:translateY(-6px);box-shadow:var(--sh);background:#262626}
 .ci .obadge{margin-top:6px}
 .qrow .btn{width:100%}
 .obadge[hidden],.fstat[hidden]{display:none}
+.ci .obadge.on{color:#17723f;background:rgba(31,138,76,.14)}.ci .obadge{color:#a8322a;background:rgba(192,57,43,.1)}.ci .obadge.on{color:#17723f;background:rgba(31,138,76,.14)}
