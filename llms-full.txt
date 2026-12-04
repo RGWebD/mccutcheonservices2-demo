@@ -20,7 +20,7 @@ McCutcheon Services provides dependable, high-quality excavation and site work s
 ## Services in detail
 
 ### Utility Trenching
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/utility-trenching/
+URL: https://mccutcheonservices.com/services/utility-trenching/
 
 Utility trenching is digging a narrow, straight trench to the depth a buried line needs, so a water, sewer, electrical, gas or communication line can be laid in it, then backfilling the trench so the ground is solid again. McCutcheon Services digs utility trenches across Ocala and 9 Florida counties for property owners, builders and contractors.
 
@@ -50,7 +50,7 @@ Q: Do you work for contractors as well as homeowners?
 A: Yes. We dig utility trenches for property owners, builders and contractors, on both residential and commercial projects.
 
 ### Water Line Trenching
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/water-line-trenching/
+URL: https://mccutcheonservices.com/services/water-line-trenching/
 
 Water line trenching is cutting the trench that a water pipe is laid in, from the meter, well or main to a house, barn, shop or irrigation system, then backfilling it. McCutcheon Services digs water line trenches in Ocala and across 9 Florida counties.
 
@@ -76,7 +76,7 @@ Q: Will my well or irrigation lines be marked by 811?
 A: Usually not. Sunshine 811 notifies the owners of public utility lines. Private lines on your property, like a well line, sprinkler system or a line to an outbuilding, need to be pointed out before digging.
 
 ### Sewer & Septic Line Trenching
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/sewer-line-trenching/
+URL: https://mccutcheonservices.com/services/sewer-line-trenching/
 
 Sewer line trenching is digging the trench a sewer or septic pipe runs in, from the house to the city sewer connection or to the septic system. Unlike most utility lines, a sewer line flows by gravity, so the trench has to hold a steady downhill slope along its whole length. McCutcheon Services digs sewer and septic line trenches across 9 Florida counties.
 
@@ -102,7 +102,7 @@ Q: Can you dig next to my foundation or fence?
 A: Yes. Tight work along fences and next to houses is where a compact excavator earns its keep.
 
 ### Electrical & Communication Line Trenching
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/electrical-communication-trenching/
+URL: https://mccutcheonservices.com/services/electrical-communication-trenching/
 
 Electrical trenching is digging the trench that underground electrical conduit or cable runs in, for example from a house or meter to a detached shop, barn, well pump, pool equipment or gate. Communication trenching does the same for phone, cable and fiber lines. McCutcheon Services digs both in Ocala and across 9 Florida counties.
 
@@ -128,7 +128,7 @@ Q: Can you trench for fiber or cable internet?
 A: Yes. Communication lines like phone, cable and fiber are part of the utility trenching we do.
 
 ### Excavation
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/excavation/
+URL: https://mccutcheonservices.com/services/excavation/
 
 Excavation is digging and moving earth to shape a site for what's going on it: a foundation, a basement, a pond, a building pad or a utility run. McCutcheon Services is an excavation contractor serving Ocala and 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia, for builders, contractors and property owners.
 
@@ -155,7 +155,7 @@ Q: What happens to the dirt you dig out?
 A: It depends on the job. Soil can be stockpiled for backfill, spread and graded on the property, or hauled away. Tell us what you'd like when you call.
 
 ### Foundation & Basement Excavation
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/foundation-basement-excavation/
+URL: https://mccutcheonservices.com/services/foundation-basement-excavation/
 
 Foundation excavation is digging the footings, stem walls or below-grade space a structure's foundation is built in, to the lines and depths on the plans. Basement excavation goes deeper to open the space below grade. McCutcheon Services digs foundations and basements in Ocala and across 9 Florida counties.
 
@@ -181,7 +181,7 @@ Q: Can you dig for an addition next to my house?
 A: Yes. A compact excavator works close to existing structures, fences and trees.
 
 ### Pond Digging & Excavation
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/pond-excavation/
+URL: https://mccutcheonservices.com/services/pond-excavation/
 
 Pond excavation is digging a new pond, or cleaning out, reshaping or enlarging an existing one, and shaping its banks and the spoil around it. McCutcheon Services digs and reshapes ponds on farms, horse properties and homesites across 9 Florida counties.
 
@@ -207,7 +207,7 @@ Q: What do you do with the dirt from a pond?
 A: It can be used on site to raise low areas or build pads, spread and graded, or hauled away.
 
 ### Building Pads
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/building-pads/
+URL: https://mccutcheonservices.com/services/building-pads/
 
 A building pad is the leveled, raised area of soil a house, shop, barn or slab sits on. Building pad prep means clearing the spot, cutting or filling soil to the planned elevation, and grading it so water drains away. McCutcheon Services builds and grades pads across 9 Florida counties.
 
@@ -233,7 +233,7 @@ Q: Does a pad need to be compacted?
 A: Most pads that carry a slab need compacted fill and may need testing. Your builder or engineer will specify what the plans call for.
 
 ### Grading
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/grading/
+URL: https://mccutcheonservices.com/services/grading/
 
 Grading is reshaping the surface of the ground to set the slopes and elevations a property needs. Rough grading moves soil to the general shape; finish grading smooths it to the final surface, ready for sod, seed, a slab or a drive. McCutcheon Services does rough and finish grading across Ocala and 9 Florida counties.
 
@@ -260,7 +260,7 @@ Q: Do you grade for homeowners or only builders?
 A: Both. We grade for property owners, builders and contractors.
 
 ### Driveway Grading
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/driveway-grading/
+URL: https://mccutcheonservices.com/services/driveway-grading/
 
 Driveway grading is shaping the base of a driveway so it's smooth and sheds water: cutting in a new drive, or regrading an existing dirt or rural drive that has rutted, potholed or washed out. McCutcheon Services grades driveways in Ocala and across 9 Florida counties.
 
@@ -286,7 +286,7 @@ Q: Do you pave driveways?
 A: We grade the driveway base. Paving or surfacing is done by a paving contractor.
 
 ### Drainage Solutions
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/drainage/
+URL: https://mccutcheonservices.com/services/drainage/
 
 Property drainage is giving rainwater a planned path off your property and away from your house, drive and outbuildings, using grading, French drains, swales, culverts and storm lines. McCutcheon Services installs drainage solutions in Ocala and across 9 Florida counties.
 
@@ -312,7 +312,7 @@ Q: Can drainage go to the street or a ditch?
 A: Where it's allowed. Where you can discharge water depends on the county, the city and your neighbors' property, so the outlet is planned before digging.
 
 ### French Drains
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/french-drains/
+URL: https://mccutcheonservices.com/services/french-drains/
 
 A French drain is a trench filled with gravel, usually with a perforated pipe in the bottom, that collects water from the soil or surface and carries it to a place it can drain. McCutcheon Services digs and installs French drains in Ocala and across 9 Florida counties.
 
@@ -338,7 +338,7 @@ Q: Where can the water go?
 A: To a lower part of the property, a swale, a ditch or a storm system where that's allowed. The outlet is planned before digging.
 
 ### Culverts, Swales & Storm Lines
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/culverts-swales/
+URL: https://mccutcheonservices.com/services/culverts-swales/
 
 A culvert is a pipe that carries water under a driveway, road or crossing. A swale is a shallow, grassed channel that carries surface runoff. A storm line is a buried pipe that carries stormwater to an outlet. McCutcheon Services installs all three in Ocala and across 9 Florida counties.
 
@@ -364,7 +364,7 @@ Q: Is a permit needed for a culvert?
 A: A culvert where a driveway meets a county or city road usually needs approval from that government. A culvert fully on private land may not. Check before work starts.
 
 ### Land Clearing
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/land-clearing/
+URL: https://mccutcheonservices.com/services/land-clearing/
 
 Land clearing is removing brush, small trees, stumps and debris from land so it can be built on, farmed, fenced or used. McCutcheon Services clears homesites, lots, pastures, fence lines and driveway routes in Ocala and across 9 Florida counties, and keeps the trees you want to keep.
 
@@ -391,7 +391,7 @@ Q: Do you clear newly purchased property?
 A: Yes. One client hired us for significant clearing and digging work at a newly acquired property.
 
 ### Site Preparation, Demo Prep & Hauling
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/services/site-preparation/
+URL: https://mccutcheonservices.com/services/site-preparation/
 
 Site preparation is everything that has to happen to raw or existing land before construction starts: clearing, demolition prep, hauling, excavation, grading, pads, drainage and utility trenches. McCutcheon Services does full site preparation in Ocala and across 9 Florida counties, so one crew handles the dirt work from start to finish.
 
@@ -420,7 +420,7 @@ A: Yes. We maintain strong relationships with contractors and property owners, a
 ## Service areas in detail
 
 ### Marion County (county seat: Ocala)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/marion-county/
+URL: https://mccutcheonservices.com/service-areas/marion-county/
 
 Yes. McCutcheon Services, LLC. is based in Ocala and works across all of Marion County, including Ocala, Silver Springs, Belleview, Dunnellon, McIntosh, Reddick and the rural parts of the county, doing utility trenching, excavation, grading, drainage and site work.
 
@@ -431,7 +431,7 @@ Towns: Ocala, Silver Springs, Belleview, Dunnellon, McIntosh, Reddick
 - Forest and rivers: The Ocala National Forest to the east and the Silver, Rainbow, Withlacoochee and Ocklawaha Rivers shape where water goes, and where it sits.
 
 ### Alachua County (county seat: Gainesville)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/alachua-county/
+URL: https://mccutcheonservices.com/service-areas/alachua-county/
 
 Yes. McCutcheon Services, LLC. serves all of Alachua County, including Gainesville, Alachua, High Springs, Newberry, Micanopy and Hawthorne, with utility trenching, excavation, grading, drainage, land clearing and site preparation.
 
@@ -442,7 +442,7 @@ Towns: Gainesville, Alachua, High Springs, Newberry, Micanopy, Hawthorne
 - Rural acreage: Farms and wooded parcels across the county mean clearing, long utility runs to barns and wells, and driveways cut through the trees.
 
 ### Levy County (county seat: Bronson)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/levy-county/
+URL: https://mccutcheonservices.com/service-areas/levy-county/
 
 Yes. McCutcheon Services, LLC. serves Levy County, including Williston, Chiefland, Bronson, Cedar Key, Inglis and Yankeetown, with utility trenching, excavation, pond digging, grading, drainage and land clearing.
 
@@ -453,7 +453,7 @@ Towns: Williston, Chiefland, Bronson, Cedar Key, Inglis, Yankeetown
 - Down to the Gulf: Toward Cedar Key, Yankeetown and Inglis, low ground and a high water table near the coast make drainage and pad elevation matter.
 
 ### Putnam County (county seat: Palatka)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/putnam-county/
+URL: https://mccutcheonservices.com/service-areas/putnam-county/
 
 Yes. McCutcheon Services, LLC. serves Putnam County, including Palatka, Interlachen, Crescent City, Welaka and Pomona Park, with utility trenching, excavation, grading, drainage, land clearing and site preparation.
 
@@ -464,7 +464,7 @@ Towns: Palatka, Interlachen, Crescent City, Welaka, Pomona Park
 - Wooded homesites: Much of the county is wooded, so clearing, pad prep and driveway grading come before the build.
 
 ### Flagler County (county seat: Bunnell)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/flagler-county/
+URL: https://mccutcheonservices.com/service-areas/flagler-county/
 
 Yes. McCutcheon Services, LLC. serves Flagler County, including Palm Coast, Bunnell, Flagler Beach and Beverly Beach, with utility trenching, excavation, grading, drainage and site preparation.
 
@@ -475,7 +475,7 @@ Towns: Palm Coast, Bunnell, Flagler Beach, Beverly Beach
 - Room to grow: New homes, pools, additions and shops across Palm Coast and Bunnell all start with pads, utility trenches and grading.
 
 ### Citrus County (county seat: Inverness)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/citrus-county/
+URL: https://mccutcheonservices.com/service-areas/citrus-county/
 
 Yes. McCutcheon Services, LLC. serves Citrus County, including Inverness, Crystal River, Homosassa, Beverly Hills, Floral City and Hernando, with utility trenching, excavation, grading, drainage, land clearing and site preparation.
 
@@ -486,7 +486,7 @@ Towns: Inverness, Crystal River, Homosassa, Beverly Hills, Floral City, Hernando
 - Same limestone: Citrus County shares the karst limestone found across this part of Florida, so digging and pond work plan for what's below.
 
 ### Sumter County (county seat: Bushnell)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/sumter-county/
+URL: https://mccutcheonservices.com/service-areas/sumter-county/
 
 Yes. McCutcheon Services, LLC. serves Sumter County, including The Villages, Wildwood, Bushnell, Webster, Center Hill and Lake Panasoffkee, with utility trenching, excavation, grading, drainage, land clearing and site preparation.
 
@@ -497,7 +497,7 @@ Towns: The Villages, Wildwood, Bushnell, Webster, Center Hill, Lake Panasoffkee
 - Lakes and river: Lake Panasoffkee and the Withlacoochee River on the county's west side mean low areas that need drainage done right.
 
 ### Lake County (county seat: Tavares)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/lake-county/
+URL: https://mccutcheonservices.com/service-areas/lake-county/
 
 Yes. McCutcheon Services, LLC. serves Lake County, including Leesburg, Clermont, Eustis, Mount Dora, Tavares and Lady Lake, with utility trenching, excavation, grading, drainage, land clearing and site preparation.
 
@@ -508,7 +508,7 @@ Towns: Leesburg, Clermont, Eustis, Mount Dora, Tavares, Lady Lake
 - Steady growth: New neighborhoods, additions, shops and pools across the county all start with pads, utility trenches and grading.
 
 ### Volusia County (county seat: DeLand)
-URL: https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/volusia-county/
+URL: https://mccutcheonservices.com/service-areas/volusia-county/
 
 Yes. McCutcheon Services, LLC. serves Volusia County, including DeLand, Deltona, Daytona Beach, Ormond Beach, New Smyrna Beach, DeBary and Orange City, with utility trenching, excavation, grading, drainage and site preparation.
 

@@ -1,5 +1,4 @@
-# Design preview. Pages carry noindex until launch.
 User-agent: *
 Allow: /
 
-Sitemap: https://rgwebd.github.io/mccutcheonservices2-demo/sitemap.xml
+Sitemap: https://mccutcheonservices.com/sitemap.xml

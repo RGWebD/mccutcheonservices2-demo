@@ -1,5 +1,5 @@
 # Business facts. Sources in ../notes.md. Never add a fact here without a source.
-BASE = "https://rgwebd.github.io/mccutcheonservices2-demo/"
+BASE = "https://mccutcheonservices.com/"
 BIZ = dict(
     name="McCutcheon Services, LLC.",
     short="McCutcheon Services",

@@ -18,42 +18,42 @@ McCutcheon Services, LLC. specializes in underground utility and excavation serv
 McCutcheon Services provides dependable, high-quality excavation and site work services built on integrity, professionalism, and hard work. We are committed to delivering reliable results, maintaining strong relationships with contractors and property owners, and approaching every project with the same dedication to quality and customer satisfaction.
 
 ## Services
-- [Utility Trenching](https://rgwebd.github.io/mccutcheonservices2-demo/services/utility-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
-- [Water Line Trenching](https://rgwebd.github.io/mccutcheonservices2-demo/services/water-line-trenching/): We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching.
-- [Sewer & Septic Line Trenching](https://rgwebd.github.io/mccutcheonservices2-demo/services/sewer-line-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
-- [Electrical & Communication Line Trenching](https://rgwebd.github.io/mccutcheonservices2-demo/services/electrical-communication-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
-- [Excavation](https://rgwebd.github.io/mccutcheonservices2-demo/services/excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
-- [Foundation & Basement Excavation](https://rgwebd.github.io/mccutcheonservices2-demo/services/foundation-basement-excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
-- [Pond Digging & Excavation](https://rgwebd.github.io/mccutcheonservices2-demo/services/pond-excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
-- [Building Pads](https://rgwebd.github.io/mccutcheonservices2-demo/services/building-pads/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
-- [Grading](https://rgwebd.github.io/mccutcheonservices2-demo/services/grading/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
-- [Driveway Grading](https://rgwebd.github.io/mccutcheonservices2-demo/services/driveway-grading/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
-- [Drainage Solutions](https://rgwebd.github.io/mccutcheonservices2-demo/services/drainage/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
-- [French Drains](https://rgwebd.github.io/mccutcheonservices2-demo/services/french-drains/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
-- [Culverts, Swales & Storm Lines](https://rgwebd.github.io/mccutcheonservices2-demo/services/culverts-swales/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
-- [Land Clearing](https://rgwebd.github.io/mccutcheonservices2-demo/services/land-clearing/): Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.
-- [Site Preparation, Demo Prep & Hauling](https://rgwebd.github.io/mccutcheonservices2-demo/services/site-preparation/): Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.
+- [Utility Trenching](https://mccutcheonservices.com/services/utility-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
+- [Water Line Trenching](https://mccutcheonservices.com/services/water-line-trenching/): We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching.
+- [Sewer & Septic Line Trenching](https://mccutcheonservices.com/services/sewer-line-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
+- [Electrical & Communication Line Trenching](https://mccutcheonservices.com/services/electrical-communication-trenching/): Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.
+- [Excavation](https://mccutcheonservices.com/services/excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
+- [Foundation & Basement Excavation](https://mccutcheonservices.com/services/foundation-basement-excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
+- [Pond Digging & Excavation](https://mccutcheonservices.com/services/pond-excavation/): Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.
+- [Building Pads](https://mccutcheonservices.com/services/building-pads/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
+- [Grading](https://mccutcheonservices.com/services/grading/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
+- [Driveway Grading](https://mccutcheonservices.com/services/driveway-grading/): Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.
+- [Drainage Solutions](https://mccutcheonservices.com/services/drainage/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
+- [French Drains](https://mccutcheonservices.com/services/french-drains/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
+- [Culverts, Swales & Storm Lines](https://mccutcheonservices.com/services/culverts-swales/): French drains, culverts, swales and storm lines that keep water moving away from your property and structures.
+- [Land Clearing](https://mccutcheonservices.com/services/land-clearing/): Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.
+- [Site Preparation, Demo Prep & Hauling](https://mccutcheonservices.com/services/site-preparation/): Clearing, demolition prep, hauling and full site preparation to get your project ready for construction.
 
 ## Service areas
 McCutcheon Services serves exactly 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia counties.
-- [Marion County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/marion-county/): Marion County is home base. We dig, trench, grade and clear from Ocala out to the forest, the rivers and the horse farms.
-- [Alachua County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/alachua-county/): North of Marion, Alachua County mixes Gainesville neighborhoods with farms and wooded acreage. We bring the same crew and the same equipment.
-- [Levy County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/levy-county/): West of Marion, Levy County runs from Williston's farms to the Gulf coast. Big lots, long runs and plenty of clearing.
-- [Putnam County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/putnam-county/): Northeast of Marion, Putnam County is river and lake country, from Palatka on the St. Johns to the lakes around Interlachen.
-- [Flagler County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/flagler-county/): On the Atlantic coast, Flagler County's Palm Coast neighborhoods and Bunnell's open land both need dirt work done right.
-- [Citrus County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/citrus-county/): Southwest of Marion, Citrus County runs from the lakes around Inverness to the springs at Crystal River and Homosassa.
-- [Sumter County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/sumter-county/): South of Marion, Sumter County mixes fast-growing communities around The Villages and Wildwood with farms and ranch land.
-- [Lake County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/lake-county/): Southeast of Marion, Lake County lives up to its name. Lakefront lots and rolling hills both need grading and drainage that work.
-- [Volusia County](https://rgwebd.github.io/mccutcheonservices2-demo/service-areas/volusia-county/): From the St. Johns River at DeLand to the Atlantic at Daytona and New Smyrna, Volusia County keeps trenching, grading and drainage in demand.
+- [Marion County](https://mccutcheonservices.com/service-areas/marion-county/): Marion County is home base. We dig, trench, grade and clear from Ocala out to the forest, the rivers and the horse farms.
+- [Alachua County](https://mccutcheonservices.com/service-areas/alachua-county/): North of Marion, Alachua County mixes Gainesville neighborhoods with farms and wooded acreage. We bring the same crew and the same equipment.
+- [Levy County](https://mccutcheonservices.com/service-areas/levy-county/): West of Marion, Levy County runs from Williston's farms to the Gulf coast. Big lots, long runs and plenty of clearing.
+- [Putnam County](https://mccutcheonservices.com/service-areas/putnam-county/): Northeast of Marion, Putnam County is river and lake country, from Palatka on the St. Johns to the lakes around Interlachen.
+- [Flagler County](https://mccutcheonservices.com/service-areas/flagler-county/): On the Atlantic coast, Flagler County's Palm Coast neighborhoods and Bunnell's open land both need dirt work done right.
+- [Citrus County](https://mccutcheonservices.com/service-areas/citrus-county/): Southwest of Marion, Citrus County runs from the lakes around Inverness to the springs at Crystal River and Homosassa.
+- [Sumter County](https://mccutcheonservices.com/service-areas/sumter-county/): South of Marion, Sumter County mixes fast-growing communities around The Villages and Wildwood with farms and ranch land.
+- [Lake County](https://mccutcheonservices.com/service-areas/lake-county/): Southeast of Marion, Lake County lives up to its name. Lakefront lots and rolling hills both need grading and drainage that work.
+- [Volusia County](https://mccutcheonservices.com/service-areas/volusia-county/): From the St. Johns River at DeLand to the Atlantic at Daytona and New Smyrna, Volusia County keeps trenching, grading and drainage in demand.
 
 ## Other pages
-- [About](https://rgwebd.github.io/mccutcheonservices2-demo/about/)
-- [Projects](https://rgwebd.github.io/mccutcheonservices2-demo/projects/)
-- [Client reviews](https://rgwebd.github.io/mccutcheonservices2-demo/reviews/)
-- [FAQ](https://rgwebd.github.io/mccutcheonservices2-demo/faq/)
-- [Contact and free estimate](https://rgwebd.github.io/mccutcheonservices2-demo/contact/)
+- [About](https://mccutcheonservices.com/about/)
+- [Projects](https://mccutcheonservices.com/projects/)
+- [Client reviews](https://mccutcheonservices.com/reviews/)
+- [FAQ](https://mccutcheonservices.com/faq/)
+- [Contact and free estimate](https://mccutcheonservices.com/contact/)
 
 ## Notes
 - No street address is published; McCutcheon Services travels to job sites.
 - No prices are published; estimates are free.
-- Full text for AI assistants: https://rgwebd.github.io/mccutcheonservices2-demo/llms-full.txt
+- Full text for AI assistants: https://mccutcheonservices.com/llms-full.txt

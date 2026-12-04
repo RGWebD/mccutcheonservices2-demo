@@ -42,7 +42,7 @@ dict(slug="foundation-basement-excavation", group="excavation", name="Foundation
  related=["excavation","building-pads","site-preparation","grading"]),
 
 dict(slug="pond-excavation", group="excavation", name="Pond Digging & Excavation", icon="pond", img="yard-wide", img2="driveway-sunset",
- title="Pond Digging & Excavation in Ocala and across 9 Florida counties, FL",
+ title="Pond Digging & Excavation in Ocala, FL & 9 Counties",
  meta="Pond digging, reshaping and expansion in Ocala and across 9 Florida counties, FL, for farms, horse properties and homesites. Free estimates from McCutcheon Services: (352) 843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Pond excavation is digging a new pond, or cleaning out, reshaping or enlarging an existing one, and shaping its banks and the "

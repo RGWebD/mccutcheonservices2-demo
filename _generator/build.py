@@ -4,7 +4,7 @@ from b7_pages import *
 HERE = os.path.dirname(os.path.abspath(__file__)); OUTD = os.path.abspath(OUT)
 def write(path, htmls):
     depth = path.count('/')
-    pre = '/mccutcheonservices2-demo/' if path == '404.html' else '../' * depth
+    pre = '/' if path == '404.html' else '../' * depth
     htmls = htmls.replace(R, pre)
     fp = os.path.join(OUTD, path + ('index.html' if path.endswith('/') or path == '' else ''))
     os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -20,13 +20,13 @@ for d in os.listdir(OUTD):
     if d not in ('images',): 
         p = os.path.join(OUTD, d); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
 for p, h in pages: write(p, h)
-# old town / regional URLs -> county pages (meta refresh, noindex, not in sitemap)
+# old town / regional URLs -> county pages (meta refresh, not in sitemap)
 for old, new in OLD_REDIRECTS.items():
     tgt = BASE + 'service-areas/' + (new + '/' if new else '')
     rel = '../' + (new + '/' if new else '')
     nm = AR[new]['name'] if new else 'Service Areas'
     write(f"service-areas/{old}/", f'<!doctype html><html lang="en-US"><head><meta charset="utf-8"><title>Moved to {nm}</title>'
-          f'<meta name="robots" content="noindex, follow"><link rel="canonical" href="{tgt}"><meta http-equiv="refresh" content="0; url={rel}">'
+          f'<link rel="canonical" href="{tgt}"><meta http-equiv="refresh" content="0; url={rel}">'
           f'</head><body><p>This page has moved to <a href="{rel}">{nm}</a>.</p></body></html>')
 os.makedirs(os.path.join(OUTD, 'css'), exist_ok=True); os.makedirs(os.path.join(OUTD, 'js'), exist_ok=True)
 shutil.copy(os.path.join(HERE, 'styles.css'), os.path.join(OUTD, 'css/styles.css'))
@@ -45,7 +45,7 @@ for p, _ in pages:
     sm.append(f'<url><loc>{BASE}{p}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>')
 sm.append('</urlset>')
 open(os.path.join(OUTD, 'sitemap.xml'), 'w').write('\n'.join(sm))
-open(os.path.join(OUTD, 'robots.txt'), 'w').write(f"# Design preview. Pages carry noindex until launch.\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+open(os.path.join(OUTD, 'robots.txt'), 'w').write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
 L = [f"# {B['name']}", "", f"> {B['tagline']} contractor in {B['city']}, Florida. {B['area_line']}. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners. Free estimates.", "",
      "## Contact", f"- Phone: {B['phone_plain']}", f"- Email: {B['email']}", f"- Based in: Ocala, FL (service-area business, no storefront)", "- Hours: Monday-Friday 6:30 AM-6:00 PM (America/New_York); closed Saturday and Sunday",
      f"- Google Business Profile: {B['gbp']}", f"- Facebook: {B['facebook']}", f"- Run by: {B['owner']}", "- Experience: 10 years industry experience", "",

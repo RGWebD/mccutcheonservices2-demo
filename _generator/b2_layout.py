@@ -89,12 +89,11 @@ def quote_form(fid="q", compact=False):
     return (f'<form data-quote action="{act}" method="POST" novalidate>{stamp}<div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>{hp}'
             f'<button class="btn" type="submit">{ic("mail")} Send my estimate request</button>{status}</form>')
 
-def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.jpg', robots='noindex, nofollow'):
+def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.jpg', robots='index, follow'):
     url = BASE + path
     lds = ''.join(ld(x) for x in extra_ld)
     head = (f'<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
       f'<title>{E(title)}</title><meta name="description" content="{E(desc)}">'
-      f'<!-- Design preview: remove noindex at launch --><meta name="robots" content="{robots}">'
       f'<link rel="canonical" href="{url}"><meta name="theme-color" content="#F08234">'
       f'<meta property="og:type" content="website"><meta property="og:site_name" content="{E(B["name"])}"><meta property="og:title" content="{E(title)}">'
       f'<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{og_img}">'
