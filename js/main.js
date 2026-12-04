@@ -33,8 +33,6 @@ const bg=$('.burger'),mn=$('.mnav');bg&&bg.addEventListener('click',()=>{const o
  bg.querySelectorAll('span').forEach((s,i)=>s.style.transform=o?(i==0?'translateY(6px) rotate(45deg)':i==2?'translateY(-6px) rotate(-45deg)':'scaleX(0)'):'')});
 $$('.mnav .acc').forEach(a=>a.addEventListener('click',()=>{const o=a.getAttribute('aria-expanded')!=='true';a.setAttribute('aria-expanded',o);$('#'+a.getAttribute('aria-controls')).hidden=!o}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mn&&mn.classList.contains('open'))bg.click()});
-// preview tab
-const pv=$('.pv');if(pv){try{if(sessionStorage.pvx)pv.remove()}catch(e){}$('button',pv)&&$('button',pv).addEventListener('click',()=>{pv.remove();try{sessionStorage.pvx=1}catch(e){}})}
 // 811 decoder tabs
 $$('[data-loc]').forEach(w=>{const tabs=$$('[role=tab]',w),pan=$('.lpanel',w);let auto=!RM,i=0,tm;
  const sel=(n,f)=>{i=(n+tabs.length)%tabs.length;tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});const t=tabs[i];

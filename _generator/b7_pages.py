@@ -26,8 +26,8 @@ def about():
 <div data-r style="--d:1">{faq_html(faqs)}</div></div></section>
 {cta_band()}'''
     person = {"@context":"https://schema.org","@type":"AboutPage","url":BASE+"about/","about":{"@id":BASE+"#business"},"mainEntity":{"@type":"Person","name":B['owner'],"worksFor":{"@id":BASE+"#business"}}}
-    return page("about/", "About McCutcheon Services, LLC. | Ocala, FL Excavation Contractor",
-                "McCutcheon Services, LLC. provides dependable, high-quality excavation and site work in Ocala, built on integrity, professionalism and hard work. 10 years industry experience.",
+    return page("about/", "About McCutcheon Services | Ocala, FL Excavation Contractor",
+                "McCutcheon Services provides dependable excavation and site work in Ocala, built on integrity, professionalism and hard work. 10 years of industry experience.",
                 body, cur="about/", extra_ld=[person, crumbs_ld(cr), faq_ld(faqs)])
 
 def projects():
@@ -40,7 +40,7 @@ def projects():
 {cta_band()}'''
     gal_ld = {"@context":"https://schema.org","@type":"ImageGallery","name":"McCutcheon Services project photos","url":BASE+"projects/",
               "image":[{"@type":"ImageObject","contentUrl":BASE+f"images/{k}.webp","description":PHOTOS[k][0]} for k in GAL]}
-    return page("projects/", "Projects: Excavation, Trenching & Grading Photos | McCutcheon Services",
+    return page("projects/", "Projects: Excavation & Trenching Photos | Ocala, FL",
                 "Photos of completed excavation, utility trenching, grading, drainage and site work by McCutcheon Services, LLC. in Ocala and across 9 Florida counties.",
                 body, cur="projects/", extra_ld=[gal_ld, crumbs_ld(cr)])
 
@@ -82,7 +82,7 @@ def faq_page():
 <p class="lead">Short, direct answers about trenching, excavation, grading, drainage, site work and digging safely in Florida.</p></div></section>
 <section class="sec gy"><div class="wrap" style="max-width:980px"><div class="jump">{jump}</div>{blocks}</div></section>
 {cta_band(h="Still have a question?", p="Call and ask. Estimates are free.")}'''
-    return page("faq/", "FAQ: Excavation, Utility Trenching, Grading & Drainage | Ocala, FL",
+    return page("faq/", "FAQ: Excavation, Trenching, Grading & Drainage | Ocala, FL",
                 f"{len(allf)} answers about utility trenching, excavation, grading, drainage, site work and calling 811 before digging in Ocala and across 9 Florida counties.",
                 body, cur="faq/", extra_ld=[crumbs_ld(cr), faq_ld(allf)])
 
@@ -107,7 +107,7 @@ def contact():
 <div class="sh" data-r><span class="kick o">We can help with</span><h2>Excavation, utility trenching, grading, drainage solutions and site work</h2></div>
 <div class="chips">{"".join(f'<a href="{svc_url(s["slug"])}">{E(s["name"])}</a>' for s in SERVICES)}</div></div></section>'''
     cp = {"@context":"https://schema.org","@type":"ContactPage","url":BASE+"contact/","about":{"@id":BASE+"#business"}}
-    return page("contact/", "Contact McCutcheon Services | Free Estimates | (352) 843-3665",
+    return page("contact/", "Contact McCutcheon Services | Free Estimates in Ocala, FL",
                 "Contact McCutcheon Services, LLC. in Ocala, FL for a free estimate on excavation, utility trenching, grading, drainage and site work. Call 352-843-3665.",
                 body, cur="contact/", extra_ld=[biz_ld(), cp, crumbs_ld(cr)])
 

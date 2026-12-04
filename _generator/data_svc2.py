@@ -1,7 +1,7 @@
 SERVICES2 = [
 dict(slug="excavation", group="excavation", name="Excavation", icon="bucket", img="yard-machine", img2="operator-field",
  title="Excavation Contractor in Ocala, FL | McCutcheon Services",
- meta="Residential and commercial excavation in Ocala and across 9 Florida counties: foundations, basements, ponds and pads, dug safely and efficiently with the right equipment. Free estimates.",
+ meta="Residential and commercial excavation in Ocala and 9 Florida counties: foundations, basements, ponds and pads, dug with the right equipment. Call 352-843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Excavation is digging and moving earth to shape a site for what's going on it: a foundation, a basement, a pond, a building pad "
          "or a utility run. McCutcheon Services is an excavation contractor serving Ocala and 9 Florida counties: Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake and Volusia, "
@@ -22,7 +22,7 @@ dict(slug="excavation", group="excavation", name="Excavation", icon="bucket", im
 
 dict(slug="foundation-basement-excavation", group="excavation", name="Foundation & Basement Excavation", icon="found", img="dirt-grade", img2="yard-wide",
  title="Foundation & Basement Excavation | Ocala, FL & 9 Counties",
- meta="Foundation, footing and basement excavation in Ocala and across 9 Florida counties, FL for builders, contractors and owner-builders. Dug to your plans. Call (352) 843-3665.",
+ meta="Foundation, footing and basement excavation in Ocala and 9 Florida counties for builders, contractors and owner-builders. Dug to your plans. Call 352-843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Foundation excavation is digging the footings, stem walls or below-grade space a structure's foundation is built in, to the "
          "lines and depths on the plans. Basement excavation goes deeper to open the space below grade. McCutcheon Services digs foundations "
@@ -43,7 +43,7 @@ dict(slug="foundation-basement-excavation", group="excavation", name="Foundation
 
 dict(slug="pond-excavation", group="excavation", name="Pond Digging & Excavation", icon="pond", img="yard-wide", img2="driveway-sunset",
  title="Pond Digging & Excavation in Ocala, FL & 9 Counties",
- meta="Pond digging, reshaping and expansion in Ocala and across 9 Florida counties, FL, for farms, horse properties and homesites. Free estimates from McCutcheon Services: (352) 843-3665.",
+ meta="Pond digging, reshaping and expansion in Ocala and 9 Florida counties for farms, horse properties and homesites. Free estimates: (352) 843-3665.",
  theirs="Foundations, basements, ponds and pads. We move earth safely and efficiently with the right equipment for every job.",
  answer=("Pond excavation is digging a new pond, or cleaning out, reshaping or enlarging an existing one, and shaping its banks and the "
          "spoil around it. McCutcheon Services digs and reshapes ponds on farms, horse properties and homesites across 9 Florida counties."),
@@ -62,8 +62,8 @@ dict(slug="pond-excavation", group="excavation", name="Pond Digging & Excavation
  related=["excavation","drainage","grading","land-clearing"]),
 
 dict(slug="building-pads", group="excavation", name="Building Pads", icon="pad", img="driveway-sunset", img2="dirt-grade",
- title="Building Pad Prep & Grading | Ocala, FL | McCutcheon Services",
- meta="Building pads for homes, shops, barns, slabs and RV pads in Ocala and across 9 Florida counties: cut, filled and graded to the right elevation. Free estimates: (352) 843-3665.",
+ title="Building Pad Prep & Grading | Ocala, FL & 9 Counties",
+ meta="Building pads for homes, shops, barns, slabs and RV pads in Ocala and 9 Florida counties: cut, filled and graded to elevation. Call (352) 843-3665.",
  theirs="Rough and finish grading that sets the right slopes and elevations for driveways, lots, lawns and building pads.",
  answer=("A building pad is the leveled, raised area of soil a house, shop, barn or slab sits on. Building pad prep means clearing the spot, "
          "cutting or filling soil to the planned elevation, and grading it so water drains away. McCutcheon Services builds and grades pads "

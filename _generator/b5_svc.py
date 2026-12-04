@@ -22,8 +22,8 @@ def services_hub():
 {cta_band()}'''
     lds = [crumbs_ld([("Home",""),("Services","services/")]), faq_ld(faqs),
            {"@context":"https://schema.org","@type":"ItemList","name":"Services","itemListElement":[{"@type":"ListItem","position":i+1,"name":s['name'],"url":BASE+f"services/{s['slug']}/"} for i,s in enumerate(SERVICES)]}]
-    return page("services/", "Excavation, Utility Trenching, Grading & Drainage Services | Ocala, FL",
-                f"All {len(SERVICES)} McCutcheon Services offerings across Ocala and 9 Florida counties: utility trenching, water, sewer and electrical trenches, excavation, ponds, pads, grading, drainage and site work.",
+    return page("services/", "Excavation, Trenching, Grading & Drainage | Ocala, FL",
+                f"All {len(SERVICES)} McCutcheon Services offerings in Ocala and 9 Florida counties: utility trenching, excavation, ponds, pads, grading, drainage and site work.",
                 body, cur="services/", extra_ld=lds)
 
 def service_page(s):

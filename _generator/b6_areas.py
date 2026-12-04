@@ -15,8 +15,8 @@ def areas_hub():
 <section class="sec gy"><div class="wrap two" style="align-items:start"><div data-r><span class="kick o">Service area FAQ</span><h2>Do you work in my county?</h2></div><div data-r>{faq_html(faqs)}</div></div></section>
 {cta_band()}'''
     il = {"@context":"https://schema.org","@type":"ItemList","name":"Service areas","itemListElement":[{"@type":"ListItem","position":i+1,"name":a['name']+", FL","url":BASE+f"service-areas/{a['slug']}/"} for i,a in enumerate(AREAS)]}
-    return page("service-areas/", "Service Areas: 9 Florida Counties from Levy to Volusia | McCutcheon Services",
-                "McCutcheon Services, LLC. serves Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake and Volusia counties, FL with excavation, utility trenching, grading, drainage and site work.",
+    return page("service-areas/", "Service Areas: 9 Florida Counties from Levy to Volusia",
+                "McCutcheon Services serves Levy, Alachua, Putnam, Flagler, Marion, Citrus, Sumter, Lake and Volusia counties with excavation, trenching, grading and drainage.",
                 body, cur="service-areas/", extra_ld=[crumbs_ld(cr), faq_ld(faqs), il])
 
 CUR = ' aria-current="page"'

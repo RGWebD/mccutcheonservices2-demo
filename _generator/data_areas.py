@@ -3,8 +3,8 @@ COUNTIES_LINE = "Marion, Alachua, Levy, Putnam, Flagler, Citrus, Sumter, Lake an
 AREAS = [
 dict(slug="marion-county", name="Marion County", seat="Ocala", kind="Home county", img="hero-palms", home=True,
  towns=["Ocala","Silver Springs","Belleview","Dunnellon","McIntosh","Reddick"],
- title="Marion County & Ocala Excavation, Utility Trenching & Site Work",
- meta="Excavation, utility trenching, grading, drainage and site work across Marion County, FL: Ocala, Silver Springs, Belleview, Dunnellon, McIntosh and Reddick. Free estimates: 352-843-3665.",
+ title="Marion County & Ocala Excavation, Trenching & Site Work",
+ meta="Excavation, utility trenching, grading and drainage in Marion County, FL: Ocala, Silver Springs, Belleview, Dunnellon, McIntosh and Reddick. Call 352-843-3665.",
  lead="Marion County is home base. We dig, trench, grade and clear from Ocala out to the forest, the rivers and the horse farms.",
  answer=("Yes. McCutcheon Services, LLC. is based in Ocala and works across all of Marion County, including Ocala, Silver Springs, Belleview, "
          "Dunnellon, McIntosh, Reddick and the rural parts of the county, doing utility trenching, excavation, grading, drainage and site work."),
@@ -16,8 +16,8 @@ dict(slug="marion-county", name="Marion County", seat="Ocala", kind="Home county
 
 dict(slug="alachua-county", name="Alachua County", seat="Gainesville", kind="County", img="operator-field",
  towns=["Gainesville","Alachua","High Springs","Newberry","Micanopy","Hawthorne"],
- title="Alachua County Excavation & Utility Trenching | Gainesville, FL",
- meta="Utility trenching, excavation, grading, drainage and land clearing in Alachua County, FL: Gainesville, Alachua, High Springs, Newberry, Micanopy and Hawthorne. Free estimates.",
+ title="Alachua County Excavation & Trenching | Gainesville, FL",
+ meta="Trenching, excavation, grading and drainage in Alachua County, FL: Gainesville, Alachua, High Springs, Newberry, Micanopy and Hawthorne. Call 352-843-3665.",
  lead="North of Marion, Alachua County mixes Gainesville neighborhoods with farms and wooded acreage. We bring the same crew and the same equipment.",
  answer=("Yes. McCutcheon Services, LLC. serves all of Alachua County, including Gainesville, Alachua, High Springs, Newberry, Micanopy and "
          "Hawthorne, with utility trenching, excavation, grading, drainage, land clearing and site preparation."),
@@ -29,8 +29,8 @@ dict(slug="alachua-county", name="Alachua County", seat="Gainesville", kind="Cou
 
 dict(slug="levy-county", name="Levy County", seat="Bronson", kind="County", img="yard-wide",
  towns=["Williston","Chiefland","Bronson","Cedar Key","Inglis","Yankeetown"],
- title="Levy County Excavation, Land Clearing & Utility Trenching, FL",
- meta="Excavation, land clearing, utility trenching, pond digging and grading in Levy County, FL: Williston, Chiefland, Bronson, Cedar Key, Inglis and Yankeetown. Call 352-843-3665.",
+ title="Levy County Excavation, Land Clearing & Trenching, FL",
+ meta="Excavation, land clearing, trenching and pond digging in Levy County, FL: Williston, Chiefland, Bronson, Cedar Key, Inglis and Yankeetown. Call 352-843-3665.",
  lead="West of Marion, Levy County runs from Williston's farms to the Gulf coast. Big lots, long runs and plenty of clearing.",
  answer=("Yes. McCutcheon Services, LLC. serves Levy County, including Williston, Chiefland, Bronson, Cedar Key, Inglis and Yankeetown, "
          "with utility trenching, excavation, pond digging, grading, drainage and land clearing."),
@@ -42,8 +42,8 @@ dict(slug="levy-county", name="Levy County", seat="Bronson", kind="County", img=
 
 dict(slug="putnam-county", name="Putnam County", seat="Palatka", kind="County", img="driveway-sunset",
  towns=["Palatka","Interlachen","Crescent City","Welaka","Pomona Park"],
- title="Putnam County Excavation & Drainage | Palatka & Interlachen, FL",
- meta="Utility trenching, excavation, grading, drainage and land clearing in Putnam County, FL: Palatka, Interlachen, Crescent City, Welaka and Pomona Park. Free estimates.",
+ title="Putnam County Excavation & Drainage | Palatka, FL",
+ meta="Utility trenching, excavation, grading and drainage in Putnam County, FL: Palatka, Interlachen, Crescent City, Welaka and Pomona Park. Call 352-843-3665.",
  lead="Northeast of Marion, Putnam County is river and lake country, from Palatka on the St. Johns to the lakes around Interlachen.",
  answer=("Yes. McCutcheon Services, LLC. serves Putnam County, including Palatka, Interlachen, Crescent City, Welaka and Pomona Park, "
          "with utility trenching, excavation, grading, drainage, land clearing and site preparation."),
@@ -55,8 +55,8 @@ dict(slug="putnam-county", name="Putnam County", seat="Palatka", kind="County", 
 
 dict(slug="flagler-county", name="Flagler County", seat="Bunnell", kind="County", img="yard-machine",
  towns=["Palm Coast","Bunnell","Flagler Beach","Beverly Beach"],
- title="Flagler County Excavation, Drainage & Trenching | Palm Coast, FL",
- meta="Drainage, swales, French drains, utility trenching, grading and site work in Flagler County, FL: Palm Coast, Bunnell, Flagler Beach and Beverly Beach. Call 352-843-3665.",
+ title="Flagler County Excavation & Drainage | Palm Coast, FL",
+ meta="Drainage, swales, French drains, trenching and grading in Flagler County, FL: Palm Coast, Bunnell, Flagler Beach and Beverly Beach. Call 352-843-3665.",
  lead="On the Atlantic coast, Flagler County's Palm Coast neighborhoods and Bunnell's open land both need dirt work done right.",
  answer=("Yes. McCutcheon Services, LLC. serves Flagler County, including Palm Coast, Bunnell, Flagler Beach and Beverly Beach, with utility "
          "trenching, excavation, grading, drainage and site preparation."),
@@ -69,7 +69,7 @@ dict(slug="flagler-county", name="Flagler County", seat="Bunnell", kind="County"
 dict(slug="citrus-county", name="Citrus County", seat="Inverness", kind="County", img="dirt-grade",
  towns=["Inverness","Crystal River","Homosassa","Beverly Hills","Floral City","Hernando"],
  title="Citrus County Excavation & Utility Trenching | Inverness, FL",
- meta="Utility trenching, excavation, grading, drainage and site work in Citrus County, FL: Inverness, Crystal River, Homosassa, Beverly Hills, Floral City and Hernando. Free estimates.",
+ meta="Trenching, excavation, grading and drainage in Citrus County, FL: Inverness, Crystal River, Homosassa, Beverly Hills, Floral City and Hernando.",
  lead="Southwest of Marion, Citrus County runs from the lakes around Inverness to the springs at Crystal River and Homosassa.",
  answer=("Yes. McCutcheon Services, LLC. serves Citrus County, including Inverness, Crystal River, Homosassa, Beverly Hills, Floral City "
          "and Hernando, with utility trenching, excavation, grading, drainage, land clearing and site preparation."),
@@ -81,8 +81,8 @@ dict(slug="citrus-county", name="Citrus County", seat="Inverness", kind="County"
 
 dict(slug="sumter-county", name="Sumter County", seat="Bushnell", kind="County", img="trailer",
  towns=["The Villages","Wildwood","Bushnell","Webster","Center Hill","Lake Panasoffkee"],
- title="Sumter County Excavation & Site Work | Wildwood, The Villages, FL",
- meta="Utility trenching, excavation, grading, drainage and land clearing in Sumter County, FL: The Villages, Wildwood, Bushnell, Webster, Center Hill and Lake Panasoffkee. Call 352-843-3665.",
+ title="Sumter County Excavation | Wildwood & The Villages, FL",
+ meta="Trenching, excavation, grading and drainage in Sumter County, FL: The Villages, Wildwood, Bushnell, Webster, Center Hill and Lake Panasoffkee.",
  lead="South of Marion, Sumter County mixes fast-growing communities around The Villages and Wildwood with farms and ranch land.",
  answer=("Yes. McCutcheon Services, LLC. serves Sumter County, including The Villages, Wildwood, Bushnell, Webster, Center Hill and Lake "
          "Panasoffkee, with utility trenching, excavation, grading, drainage, land clearing and site preparation."),
@@ -94,8 +94,8 @@ dict(slug="sumter-county", name="Sumter County", seat="Bushnell", kind="County",
 
 dict(slug="lake-county", name="Lake County", seat="Tavares", kind="County", img="hero-palms",
  towns=["Leesburg","Clermont","Eustis","Mount Dora","Tavares","Lady Lake"],
- title="Lake County Excavation, Grading & Drainage | Leesburg to Clermont, FL",
- meta="Utility trenching, excavation, grading, drainage and site work in Lake County, FL: Leesburg, Clermont, Eustis, Mount Dora, Tavares and Lady Lake. Free estimates.",
+ title="Lake County Excavation & Drainage | Leesburg to Clermont, FL",
+ meta="Utility trenching, excavation, grading and drainage in Lake County, FL: Leesburg, Clermont, Eustis, Mount Dora, Tavares and Lady Lake. Call 352-843-3665.",
  lead="Southeast of Marion, Lake County lives up to its name. Lakefront lots and rolling hills both need grading and drainage that work.",
  answer=("Yes. McCutcheon Services, LLC. serves Lake County, including Leesburg, Clermont, Eustis, Mount Dora, Tavares and Lady Lake, "
          "with utility trenching, excavation, grading, drainage, land clearing and site preparation."),
@@ -107,8 +107,8 @@ dict(slug="lake-county", name="Lake County", seat="Tavares", kind="County", img=
 
 dict(slug="volusia-county", name="Volusia County", seat="DeLand", kind="County", img="yard-wide",
  towns=["DeLand","Deltona","Daytona Beach","Ormond Beach","New Smyrna Beach","DeBary","Orange City"],
- title="Volusia County Excavation, Drainage & Trenching | DeLand to Daytona",
- meta="Utility trenching, excavation, grading, drainage and site work in Volusia County, FL: DeLand, Deltona, Daytona Beach, Ormond Beach, New Smyrna Beach, DeBary and Orange City. Call 352-843-3665.",
+ title="Volusia County Excavation & Drainage | DeLand to Daytona",
+ meta="Trenching, excavation, grading and drainage in Volusia County, FL: DeLand, Deltona, Daytona Beach, Ormond Beach, New Smyrna Beach and Orange City.",
  lead="From the St. Johns River at DeLand to the Atlantic at Daytona and New Smyrna, Volusia County keeps trenching, grading and drainage in demand.",
  answer=("Yes. McCutcheon Services, LLC. serves Volusia County, including DeLand, Deltona, Daytona Beach, Ormond Beach, New Smyrna Beach, "
          "DeBary and Orange City, with utility trenching, excavation, grading, drainage and site preparation."),

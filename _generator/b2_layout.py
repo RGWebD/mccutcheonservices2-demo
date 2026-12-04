@@ -48,10 +48,9 @@ def footer():
       f'<div><p class="fh">Service Areas</p><ul>{ar}</ul><p class="fh" style="margin-top:22px">Company</p><ul>'
       + ''.join(f'<li><a href="{R}{u}">{n}</a></li>' for n, u in [("Services","services/")]+NAV[1:]) +
       f'</ul></div>'
-      f'<div class="bot"><span>© <span data-year>2026</span> {E(B["name"])} All rights reserved.</span><span>Design preview by <a href="https://rgwebd.github.io/" rel="noopener">RGWebD</a></span></div>'
+      f'<div class="bot"><span>© <span data-year>2026</span> {E(B["name"])} All rights reserved.</span><span>Website by <a href="https://rgwebd.com/" rel="noopener">RGWebD</a></span></div>'
       f'</div></footer>'
       f'<div class="mbar"><a class="btn" href="{TEL}">{ic("phone")} Call</a><a class="btn dk" href="{R}contact/#estimate">Free estimate</a></div>'
-      f'<aside class="pv" aria-label="Design preview notice"><span>Design preview · <a href="https://rgwebd.github.io/">RGWebD</a></span><button aria-label="Hide preview notice">×</button></aside>'
       f'<div class="tlb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="pr" aria-label="Previous photo">‹</button><figure style="margin:0"><img alt=""></figure><button class="nx" aria-label="Next photo">›</button></div>'
       f'<script src="{R}js/main.js" defer></script>')
 

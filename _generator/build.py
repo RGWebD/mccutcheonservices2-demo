@@ -28,6 +28,17 @@ for old, new in OLD_REDIRECTS.items():
     write(f"service-areas/{old}/", f'<!doctype html><html lang="en-US"><head><meta charset="utf-8"><title>Moved to {nm}</title>'
           f'<link rel="canonical" href="{tgt}"><meta http-equiv="refresh" content="0; url={rel}">'
           f'</head><body><p>This page has moved to <a href="{rel}">{nm}</a>.</p></body></html>')
+# leftover Wix placeholder URLs -> homepage (folder and .html forms; noindex; not in sitemap)
+home = BASE.rstrip('/') + '/'
+blank = (f'<!doctype html><html lang="en-US"><head><meta charset="utf-8"><title>McCutcheon Services</title>'
+         f'<link rel="canonical" href="{home}">'
+         f'<meta name="robots" content="noindex, follow">'
+         f'<meta http-equiv="refresh" content="0; url={home}">'
+         f'<script>location.replace({home!r})</script>'
+         f'</head><body><p>This page has moved to <a href="{home}">McCutcheon Services</a>.</p></body></html>')
+for slug in ('blank', 'blank-1', 'blank-2', 'blank-3', 'blank-4'):
+    write(f'{slug}/', blank)
+    write(f'{slug}.html', blank)
 os.makedirs(os.path.join(OUTD, 'css'), exist_ok=True); os.makedirs(os.path.join(OUTD, 'js'), exist_ok=True)
 shutil.copy(os.path.join(HERE, 'styles.css'), os.path.join(OUTD, 'css/styles.css'))
 shutil.copy(os.path.join(HERE, 'main.js'), os.path.join(OUTD, 'js/main.js'))
@@ -46,6 +57,9 @@ for p, _ in pages:
 sm.append('</urlset>')
 open(os.path.join(OUTD, 'sitemap.xml'), 'w').write('\n'.join(sm))
 open(os.path.join(OUTD, 'robots.txt'), 'w').write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+open(os.path.join(OUTD, 'CNAME'), 'w').write('mccutcheonservices.com\n')
+idxkey = open(os.path.join(HERE, '..', 'indexnow-key.txt')).read().strip()
+open(os.path.join(OUTD, idxkey + '.txt'), 'w').write(idxkey + '\n')
 L = [f"# {B['name']}", "", f"> {B['tagline']} contractor in {B['city']}, Florida. {B['area_line']}. Utility trenching, excavation, grading, drainage and site work for builders, contractors and property owners. Free estimates.", "",
      "## Contact", f"- Phone: {B['phone_plain']}", f"- Email: {B['email']}", f"- Based in: Ocala, FL (service-area business, no storefront)", "- Hours: Monday-Friday 6:30 AM-6:00 PM (America/New_York); closed Saturday and Sunday",
      f"- Google Business Profile: {B['gbp']}", f"- Facebook: {B['facebook']}", f"- Run by: {B['owner']}", "- Experience: 10 years industry experience", "",

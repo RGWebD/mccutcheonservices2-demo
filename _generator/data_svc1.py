@@ -10,7 +10,7 @@ GROUPS = [
 SERVICES = [
 dict(slug="utility-trenching", group="underground", name="Utility Trenching", icon="trench", img="operator-field", img2="trench-pipe",
  title="Utility Trenching in Ocala, FL & 9 Counties",
- meta="Utility trenching in Ocala and across 9 Florida counties for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec. Free estimates: (352) 843-3665.",
+ meta="Utility trenching in Ocala and 9 Florida counties for water, sewer, electrical, gas and communication lines, dug to depth and backfilled. Call (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Utility trenching is digging a narrow, straight trench to the depth a buried line needs, so a water, sewer, electrical, gas or "
          "communication line can be laid in it, then backfilling the trench so the ground is solid again. McCutcheon Services digs "
@@ -34,7 +34,7 @@ dict(slug="utility-trenching", group="underground", name="Utility Trenching", ic
 
 dict(slug="water-line-trenching", group="underground", name="Water Line Trenching", icon="drop", img="yard-wide", img2="trench-sunset",
  title="Water Line Trenching in Ocala, FL | McCutcheon Services",
- meta="Water line trenching in Ocala and across 9 Florida counties: new water service runs, lines to barns and outbuildings, and irrigation mains, dug to depth and backfilled. Call (352) 843-3665.",
+ meta="Water line trenching in Ocala and 9 Florida counties: new service runs, lines to barns and outbuildings, and irrigation mains, dug to depth. Call 352-843-3665.",
  theirs="We provide dependable solutions for water, sewer, electrical, drainage systems, and utility trenching.",
  answer=("Water line trenching is cutting the trench that a water pipe is laid in, from the meter, well or main to a house, barn, shop or "
          "irrigation system, then backfilling it. McCutcheon Services digs water line trenches in Ocala and across 9 Florida counties."),
@@ -54,7 +54,7 @@ dict(slug="water-line-trenching", group="underground", name="Water Line Trenchin
 
 dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line Trenching", icon="pipe", img="yard-machine", img2="trench-fence",
  title="Sewer & Septic Line Trenching in Ocala, FL & 9 Counties",
- meta="Sewer and septic line trenching in Ocala and across 9 Florida counties, FL. Trenches dug to depth and grade for sewer laterals and septic lines, then backfilled. Free estimates.",
+ meta="Sewer and septic line trenching in Ocala and 9 Florida counties, dug to depth and grade for laterals and septic lines, then backfilled. Call (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Sewer line trenching is digging the trench a sewer or septic pipe runs in, from the house to the city sewer connection or to the "
          "septic system. Unlike most utility lines, a sewer line flows by gravity, so the trench has to hold a steady downhill slope along its "
@@ -74,8 +74,8 @@ dict(slug="sewer-line-trenching", group="underground", name="Sewer & Septic Line
  related=["utility-trenching","water-line-trenching","drainage","excavation"]),
 
 dict(slug="electrical-communication-trenching", group="underground", name="Electrical & Communication Line Trenching", icon="bolt", img="trailer", img2="trench-sunset",
- title="Electrical Conduit & Communication Line Trenching | Ocala, FL",
- meta="Trenching for underground electrical conduit, power to shops, barns, wells and gates, and phone, cable and fiber lines in Ocala and across 9 Florida counties. Call (352) 843-3665.",
+ title="Electrical & Communication Line Trenching | Ocala, FL",
+ meta="Trenching for electrical conduit, power to shops, barns, wells and gates, plus phone, cable and fiber in Ocala and 9 Florida counties. Call (352) 843-3665.",
  theirs="Precise trenching for water, sewer, electrical, gas and communication lines, dug to depth and backfilled to spec.",
  answer=("Electrical trenching is digging the trench that underground electrical conduit or cable runs in, for example from a house or "
          "meter to a detached shop, barn, well pump, pool equipment or gate. Communication trenching does the same for phone, cable and "

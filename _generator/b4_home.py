@@ -75,6 +75,6 @@ def home():
 <div class="ctas"><a class="btn ln" href="{R}faq/">Full FAQ {ic("arrow")}</a></div></div><div data-r style="--d:1">{faq_html(HOME_FAQ)}</div></div></section>
 {cta_band()}'''
     lds = [biz_ld(), {"@context":"https://schema.org","@type":"WebSite","@id":BASE+"#site","name":B['name'],"url":BASE,"publisher":{"@id":BASE+"#business"}}, faq_ld(HOME_FAQ)]
-    return page("", "McCutcheon Services, LLC. | Underground Utility & Excavation in Ocala, FL",
-                "Ocala, FL underground utility and excavation contractor: utility trenching, excavation, grading, drainage and site work across 9 Central Florida counties. Free estimates: 352-843-3665.",
+    return page("", "McCutcheon Services | Utility & Excavation in Ocala, FL",
+                "Ocala, FL underground utility and excavation contractor: trenching, grading, drainage and site work across 9 Central Florida counties. Call 352-843-3665.",
                 body, cur="", extra_ld=lds)
