@@ -59,7 +59,11 @@ $$('form[data-quote]').forEach(f=>{const st=$('.fstat',f),btn=$('button[type=sub
  f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;
   const v=n=>(f.elements[n]&&f.elements[n].value||'').trim();if(v('_honey'))return;
   const type=(f.querySelector('input[name=type]:checked')||{}).value||'';
+  /* FormSubmit.co always appends its own "Submitted at … (UTC)" footer; no documented param changes that timezone or hides it. */
+  const when=new Date().toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+  const hid=f.elements['Submitted (Florida time)'];if(hid)hid.value=when;
   const d={_subject:'Free estimate request - '+(v('service')||'General')+(v('loc')?' ('+v('loc')+')':''),_template:'table',_captcha:'false',
+   'Submitted (Florida time)':when,
    'Project type':type||'-','Name':[v('fn'),v('ln')].filter(Boolean).join(' ')||'-','Phone':v('ph')||'-','Email':v('em')||'-',
    'Service needed':v('service')||'-','Project location':v('loc')||'-','Project details':v('msg')||'-','Sent from':location.href};
   if(v('em'))d._replyto=v('em');

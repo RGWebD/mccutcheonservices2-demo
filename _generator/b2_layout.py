@@ -76,6 +76,7 @@ def quote_form(fid="q", compact=False):
     svc = f'<div class="fl"><label for="{fid}-sv">Service needed</label><select id="{fid}-sv" name="service"><option value="">Choose a service</option>{opts}</select></div>'
     loc = f'<div class="fl"><label for="{fid}-lo">Project location</label><input id="{fid}-lo" name="loc" placeholder="City or county" list="{fid}-al"><datalist id="{fid}-al">' + ''.join(f'<option value="{E(a["name"])}">' for a in AREAS) + '</datalist></div>'
     msg = f'<div class="fl full"><label for="{fid}-ms">Tell us about your project</label><textarea id="{fid}-ms" name="msg" placeholder="What needs digging, grading or draining, and roughly how big is it?"></textarea></div>'
+    stamp = '<input type="hidden" name="Submitted (Florida time)" value="">'
     hp = '<div class="hpot" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>'
     status = '<div class="fstat" role="status" aria-live="polite" hidden></div>'
     act = f'https://formsubmit.co/{B["email"]}'
@@ -83,9 +84,9 @@ def quote_form(fid="q", compact=False):
         fn1 = f'<div class="fl"><label for="{fid}-fn">First name *</label><input id="{fid}-fn" name="fn" autocomplete="given-name" required></div>'
         ph1 = f'<div class="fl"><label for="{fid}-ph">Phone *</label><input id="{fid}-ph" name="ph" type="tel" autocomplete="tel" required></div>'
         em1 = f'<div class="fl"><label for="{fid}-em">Email (optional)</label><input id="{fid}-em" name="em" type="email" autocomplete="email"></div>'
-        return (f'<form data-quote action="{act}" method="POST" novalidate class="qrow">{seg}{fn1}{ph1}{em1}{svc}{loc}{hp}'
+        return (f'<form data-quote action="{act}" method="POST" novalidate class="qrow">{stamp}{seg}{fn1}{ph1}{em1}{svc}{loc}{hp}'
                 f'<div class="fl"><span class="lb" aria-hidden="true">&nbsp;</span><button class="btn" type="submit">{ic("mail")} Send request</button></div>{status}</form>')
-    return (f'<form data-quote action="{act}" method="POST" novalidate><div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>{hp}'
+    return (f'<form data-quote action="{act}" method="POST" novalidate>{stamp}<div class="fgrid">{seg}{names}{contact}{svc}{loc}{msg}</div>{hp}'
             f'<button class="btn" type="submit">{ic("mail")} Send my estimate request</button>{status}</form>')
 
 def page(path, title, desc, body, cur='', extra_ld=(), og_img='images/og-badge.jpg', robots='noindex, nofollow'):
