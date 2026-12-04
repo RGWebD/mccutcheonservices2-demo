@@ -236,7 +236,7 @@ a.card:hover{transform:translateY(-6px);box-shadow:var(--sh);background:#262626}
 .ft{background:var(--gr);color:var(--ink);padding:70px 0 30px;font-size:15px}
 .ft .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
 .ft .lk img{width:300px;max-width:100%;border-radius:10px;background:#000}
-.ft h4{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:6px 0 14px;color:var(--br)}
+.ft h4,.ft .fh{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:6px 0 14px;color:var(--br)}
 .ft ul{list-style:none;margin:0;padding:0}.ft li{margin:0 0 7px}.ft a{text-decoration:none}.ft a:hover{color:var(--or2);text-decoration:underline}
 .ft .bot{grid-column:1/-1;border-top:1px solid #c6c6c6;padding-top:20px;margin-top:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#555}
 .ft .big a{font-size:22px;color:var(--br)}
@@ -318,6 +318,8 @@ a.card:hover{transform:translateY(-6px);box-shadow:var(--sh);background:#262626}
 .obadge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:rgba(192,57,43,.16);color:#e8796d;vertical-align:middle}
 .obadge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .obadge.on{background:rgba(31,138,76,.18);color:#3fcf7f}
+.ft .obadge.on{background:#e5f4ea;color:#0d5c32}
+.ft .obadge{color:#8d241c;background:#f8e8e6}
 .ci .obadge{margin-top:6px}
 .qrow .btn{width:100%}
 .obadge[hidden],.fstat[hidden]{display:none}

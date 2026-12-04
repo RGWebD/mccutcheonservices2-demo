@@ -45,11 +45,26 @@ ICONS = {
 def ic(n, cls=''):
     return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ICONS[n]}</svg>'
 
+IMG_DIM = {
+    "dirt-grade": (960, 448),
+    "driveway-sunset": (960, 448),
+    "hero-palms": (960, 720),
+    "operator-field": (960, 720),
+    "trailer": (960, 720),
+    "trench-fence": (788, 960),
+    "trench-pipe": (448, 960),
+    "trench-sunset": (720, 960),
+    "yard-machine": (960, 720),
+    "yard-wide": (960, 720),
+}
+
 def img(key, sizes='(max-width:760px) 100vw, 50vw', lazy=True, cls='', alt=None):
     a = E(alt or PHOTOS[key][0])
     l = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
+    w, h = IMG_DIM.get(key, (None, None))
+    dim = f' width="{w}" height="{h}"' if w else ''
     return (f'<img class="{cls}" src="{R}images/{key}-m.webp" srcset="{R}images/{key}-m.webp 960w, {R}images/{key}.webp 1700w" '
-            f'sizes="{sizes}" alt="{a}"{l}>')
+            f'sizes="{sizes}" alt="{a}"{dim}{l}>')
 
 def svc_url(s): return f"{R}services/{s}/"
 def area_url(a): return f"{R}service-areas/{a}/"

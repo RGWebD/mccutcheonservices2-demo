@@ -43,9 +43,9 @@ def footer():
       f'<p class="big"><a href="{TEL}">{B["phone_plain"]}</a></p>'
       f'<p><a href="{MAIL}">{B["email"]}</a><br>Hours: {B["hours"]} <span class="obadge" data-open hidden></span></p>'
       f'<p><a href="{B["gbp"]}" rel="noopener" target="_blank">{ic("google","")} Find us on Google</a> · <a href="{B["facebook"]}" rel="noopener" target="_blank">Facebook</a></p></div>'
-      f'<div><h4>Underground &amp; Excavation</h4><ul>{g(("underground","excavation"))}</ul></div>'
-      f'<div><h4>Grading, Drainage &amp; Site Work</h4><ul>{g(("grading","drainage","sitework"))}</ul></div>'
-      f'<div><h4>Service Areas</h4><ul>{ar}</ul><h4 style="margin-top:22px">Company</h4><ul>'
+      f'<div><p class="fh">Underground &amp; Excavation</p><ul>{g(("underground","excavation"))}</ul></div>'
+      f'<div><p class="fh">Grading, Drainage &amp; Site Work</p><ul>{g(("grading","drainage","sitework"))}</ul></div>'
+      f'<div><p class="fh">Service Areas</p><ul>{ar}</ul><p class="fh" style="margin-top:22px">Company</p><ul>'
       + ''.join(f'<li><a href="{R}{u}">{n}</a></li>' for n, u in [("Services","services/")]+NAV[1:]) +
       f'</ul></div>'
       f'<div class="bot"><span>© <span data-year>2026</span> {E(B["name"])} All rights reserved.</span><span>Design preview by <a href="https://rgwebd.github.io/" rel="noopener">RGWebD</a></span></div>'
